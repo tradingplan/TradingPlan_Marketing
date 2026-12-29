@@ -1,8 +1,9 @@
-> **Status:** conteúdo extraído da fonte histórica; pendente de revisão humana, validação das afirmações e adaptação visual. Não publicar sem aprovação.
+> **Status:** registro operacional legado com classificação incorreta. Esta peça é institucional/educativa, não promoção direta do MyTrading.Life. **Não usar este caminho como destino de produção.** Consultar a versão editorial institucional em `current/institutional/POST-04-voce-precisa-saber-parar-V2.md`.
 >
-> **Fonte:** `archive/extractions/instagram-trading-plan-club-2/POST-04-voce-precisa-saber-parar.md`
+> **Fonte histórica:** `archive/extractions/instagram-trading-plan-club-2/POST-04-voce-precisa-saber-parar.md`
+>
+> O conteúdo abaixo é a extração anterior, preservada para rastreabilidade. A versão editorial de trabalho está no destino institucional indicado acima.
 
-# POST 04 — Você não perde dinheiro por não saber operar. Às vezes, perde por não saber parar.
 
 **Categoria:** Psicologia e gestão  
 **Formato:** Carrossel Instagram  
