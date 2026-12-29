@@ -39,6 +39,8 @@ A extração não significa aprovação editorial ou confirmação de publicaç�
 - **Revisão humana:** todo material extraído segue para avaliação antes de ser considerado aprovado.
 - **Simplicidade:** não criar pastas, subpastas, documentos ou processos sem necessidade operacional clara.
 
+- **Relatório individual de revisão:** cada peça extraída recebe um relatório editorial próprio, salvo junto dela na pasta do produto ou tema em `current/`, para revisão humana posterior.
+
 ## Estrutura do repositório
 
 | Diretório | Uso |
