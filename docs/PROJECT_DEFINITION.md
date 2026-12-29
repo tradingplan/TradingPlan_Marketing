@@ -99,6 +99,29 @@ O fluxo padrão é simples e pode ser adaptado à fonte:
 
 Não é necessário concluir uma auditoria geral da fonte antes de começar a extrair conteúdos úteis.
 
+### 5.1 Relatório individual de revisão — obrigatório
+
+Cada peça extraída deve receber um relatório individual de revisão, no mesmo padrão editorial utilizado nas extrações do Instagram Trading Plan Club 2.
+
+O relatório deve ser salvo junto à peça, na pasta dedicada ao produto ou tema em `current/products/<produto>/` ou `current/institutional/`, conforme sua classificação.
+
+O relatório deve conter, de forma objetiva e útil para revisão posterior:
+
+- Identificação da peça e referência à fonte original.
+- Síntese do conteúdo e finalidade editorial.
+- Pontos aproveitáveis e aspectos que funcionam.
+- Problemas, imprecisões e ajustes necessários.
+- Validações técnicas ou de produto pendentes, quando aplicáveis.
+- Orientação para produção/adaptação visual.
+- Checklist de revisão humana.
+- Decisão editorial sugerida, sem substituir a aprovação humana.
+
+O relatório é um instrumento de revisão, não uma auditoria técnica da extração. Não deve gerar verificações redundantes nem burocracia. Seu propósito é permitir que a revisão humana seja feita posteriormente sem precisar reler a conversa de origem.
+
+Usar nome de arquivo claro e associado à peça, por exemplo: `REVISAO-POST-01-titulo-da-peca.md`.
+
+Essa exigência vale para cada peça recuperada, inclusive quando várias peças forem extraídas de uma mesma conversa ou fonte. A peça e seu relatório devem permanecer juntos no destino operacional correspondente; a fonte histórica continua preservada em `archive/`.
+
 ## 6. Organização do repositório
 
 A estrutura existente deve ser utilizada de forma pragmática. As pastas de nível principal têm as seguintes finalidades:
