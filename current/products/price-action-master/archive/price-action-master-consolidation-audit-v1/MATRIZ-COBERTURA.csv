@@ -1,0 +1,12 @@
+﻿Categoria;Peça;Origem presente;Versão revisada no pacote;Cópia original literal;Status editorial;Pendências principais
+Posts;POST-001-apresentacao-geral.md;Sim;Sim;Sim;"Revisado; texto reconstruído/revisado";Confirmar módulos, idiomas, offline-first e captura principal.
+Stories;STORIES-QUIZ-CANDLESTICKS.md;Sim;Sim;Sim;"6 quizzes únicos revisados; QUIZ-07 duplicado pendente";Validar alternativas, gabaritos e artes.
+Carrosséis;CAR-001-interpretar-doji.md;Sim;Sim;Sim;"Revisado; reconstrução editorial";Texto literal integral e asset associado pendentes.
+Carrosséis;CAR-002-erros-interpretar-candlesticks.md;Sim;Sim;Sim;"Revisado; reconstrução editorial";Texto literal integral e asset associado pendentes.
+Carrosséis;CAR-003-o-que-movimenta-o-mercado-hoje.md;Sim;Sim;Sim;"Revisado; reconstrução editorial";Dados econômicos e eventos exigem validação temporal.
+Carrosséis;CAR-004-conhece-o-ativo-que-opera.md;Sim;Sim;Sim;"Revisado; reconstrução editorial";Especificações e contratos exigem validação.
+Carrosséis;CAR-005-glossario-economico.md;Sim;Sim;Sim;"Revisado; reconstrução editorial";Revisão terminológica final.
+Carrosséis;free-vs-pro.md;Sim;Sim;Sim;"Revisado; base textual original preservada em source-original";Confirmar recursos, preço e condições comerciais atuais.
+Reels;REEL-001-setup-quando-nao-operar.md;Sim;Sim;Sim;Roteiro reconstruído e revisado;Conferir telas, gravar e editar.
+Reels;REEL-002-setup-ou-ideia-de-trade.md;Sim;Sim;Sim;Roteiro reconstruído e revisado;Conferir telas, gravar e editar.
+Reels;REEL-003-um-aplicativo-varias-ferramentas.md;Sim;Sim;Sim;Roteiro reconstruído e revisado;Conferir módulos, telas, gravar e editar.

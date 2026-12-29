@@ -1,0 +1,52 @@
+{
+  "package": "price-action-master-stories-review-v1",
+  "source": "price-action-master-campaign-editorial-v2-consolidado.zip",
+  "assets_reviewed": 14,
+  "stories_topics": 6,
+  "publication_status": "not approved; editorial and visual corrections pending",
+  "selected_primary_candidates": [
+    {
+      "quiz": "QUIZ-01",
+      "theme": "Doji",
+      "asset_id": "PAM-ASSET-009",
+      "filename": "a_clean_high_contrast_modern_infographic_triptyc.png",
+      "status": "Needs editing"
+    },
+    {
+      "quiz": "QUIZ-02",
+      "theme": "Martelo",
+      "asset_id": "PAM-ASSET-003",
+      "filename": "a_vertical_dark_trading_themed_infographic_poster.png",
+      "status": "Needs technical copy review"
+    },
+    {
+      "quiz": "QUIZ-03",
+      "theme": "Engolfo de Alta",
+      "asset_id": "PAM-ASSET-001",
+      "filename": "a_vertical_high_contrast_digital_poster_quiz_grap.png",
+      "status": "Needs consolidation and editing"
+    },
+    {
+      "quiz": "QUIZ-04",
+      "theme": "Estrela da Manhã",
+      "asset_id": "PAM-ASSET-008",
+      "filename": "a_cohesive_tri_panel_instagram_stories_style_inf.png",
+      "status": "Needs technical copy review"
+    },
+    {
+      "quiz": "QUIZ-05",
+      "theme": "Estrela da Noite",
+      "asset_id": "PAM-ASSET-010",
+      "filename": "a_crisp_high_contrast_neon_green_black_themed_tr.png",
+      "status": "Needs technical copy review"
+    },
+    {
+      "quiz": "QUIZ-06",
+      "theme": "Martelo Invertido",
+      "asset_id": "PAM-ASSET-005",
+      "filename": "a_widescreen_triptych_instagram_story_style_graphi.png",
+      "status": "Needs technical copy review"
+    }
+  ],
+  "policy": "No original image files modified; no publication status inferred."
+}

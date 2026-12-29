@@ -1,0 +1,81 @@
+{
+  "package": "price-action-master-carrosseis-v1",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "03-carrosseis/individual/CAR-001-interpretar-doji.md",
+      "bytes": 3403,
+      "sha256": "6a4124c36d178022b1c1b1511be80f74590e856fa312103ca17710de26f7167d"
+    },
+    {
+      "path": "03-carrosseis/individual/CAR-002-erros-interpretar-candlesticks.md",
+      "bytes": 3262,
+      "sha256": "b5aba7d0b6be87be6e9e0b3946206b33375a1da8f6e14f849f5f018cdf79323a"
+    },
+    {
+      "path": "03-carrosseis/individual/CAR-003-o-que-movimenta-o-mercado-hoje.md",
+      "bytes": 3723,
+      "sha256": "1794580d87331ad595b4b529b31d1197b883987eba035eb5ccdfa8f53727fb3e"
+    },
+    {
+      "path": "03-carrosseis/individual/CAR-004-conhece-o-ativo-que-opera.md",
+      "bytes": 3466,
+      "sha256": "2546bf4ad6ef86b9b9731f5f795150d5d884e9f4560bfdb28caea488b33fdd1a"
+    },
+    {
+      "path": "03-carrosseis/individual/CAR-005-glossario-economico.md",
+      "bytes": 3164,
+      "sha256": "f3a1bf184b49f1d57c58fbafb0e1b1e8f9861558d16e89871130d4dbff4a504e"
+    },
+    {
+      "path": "03-carrosseis/individual/CAR-006-free-vs-pro.md",
+      "bytes": 3458,
+      "sha256": "530bfe9caa83b6583afd411fe38868939a71b94c709e379cdec83c72cae566ce"
+    },
+    {
+      "path": "AUDITORIA-EDITORIAL.md",
+      "bytes": 2902,
+      "sha256": "aaf0be147a531dcba7ea713db9af1f90f876391d5f7b6db2877a4c31ed96bd66"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2613,
+      "sha256": "7cc7f8498e0de6d8e5a2f1bfc7de970f6e0ddd2803b56683d50404ad2eb3bcbb"
+    },
+    {
+      "path": "source-original/CAR-001-interpretar-doji.md",
+      "bytes": 1451,
+      "sha256": "ea6e773715ae3c57c4abf59954450cd0f9ff16d86ed16b7d3487548982bbebcc"
+    },
+    {
+      "path": "source-original/CAR-002-erros-interpretar-candlesticks.md",
+      "bytes": 1456,
+      "sha256": "cf37aead980ebc9a39d7e84d69b7621da156c5f65d5062a2674764f5e5ac42a4"
+    },
+    {
+      "path": "source-original/CAR-003-o-que-movimenta-o-mercado-hoje.md",
+      "bytes": 1342,
+      "sha256": "aa47db70df2f5c2dbf546750c7f6f1d1d28b8ef0f77a787cb4b91adfe683f195"
+    },
+    {
+      "path": "source-original/CAR-004-conhece-o-ativo-que-opera.md",
+      "bytes": 1155,
+      "sha256": "6fe9c03781c897d3763de78dcf84d45f28e585b14c5f4da54fb764bb9fecdfd2"
+    },
+    {
+      "path": "source-original/CAR-005-glossario-economico.md",
+      "bytes": 1420,
+      "sha256": "8c051d03d74a925860faa6c5061dd4a35afda15c3497c5bae70c249431313d25"
+    },
+    {
+      "path": "source-original/README.md",
+      "bytes": 899,
+      "sha256": "ed32810c4e750db2637205d70174bb331ed05b0f3662f1a9c3594fb730322609"
+    },
+    {
+      "path": "source-original/free-vs-pro.md",
+      "bytes": 2061,
+      "sha256": "de5345c718e9682b292f4a14f3f964ac73f58047cb6c18880b0eb05f877cc176"
+    }
+  ]
+}

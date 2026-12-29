@@ -1,0 +1,101 @@
+[
+  {
+    "Categoria": "Posts",
+    "Peça": "POST-001-apresentacao-geral.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; texto reconstruído/revisado",
+    "Pendências principais": "Confirmar módulos, idiomas, offline-first e captura principal."
+  },
+  {
+    "Categoria": "Stories",
+    "Peça": "STORIES-QUIZ-CANDLESTICKS.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "6 quizzes únicos revisados; QUIZ-07 duplicado pendente",
+    "Pendências principais": "Validar alternativas, gabaritos e artes."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "CAR-001-interpretar-doji.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; reconstrução editorial",
+    "Pendências principais": "Texto literal integral e asset associado pendentes."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "CAR-002-erros-interpretar-candlesticks.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; reconstrução editorial",
+    "Pendências principais": "Texto literal integral e asset associado pendentes."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "CAR-003-o-que-movimenta-o-mercado-hoje.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; reconstrução editorial",
+    "Pendências principais": "Dados econômicos e eventos exigem validação temporal."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "CAR-004-conhece-o-ativo-que-opera.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; reconstrução editorial",
+    "Pendências principais": "Especificações e contratos exigem validação."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "CAR-005-glossario-economico.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; reconstrução editorial",
+    "Pendências principais": "Revisão terminológica final."
+  },
+  {
+    "Categoria": "Carrosséis",
+    "Peça": "free-vs-pro.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Revisado; base textual original preservada em source-original",
+    "Pendências principais": "Confirmar recursos, preço e condições comerciais atuais."
+  },
+  {
+    "Categoria": "Reels",
+    "Peça": "REEL-001-setup-quando-nao-operar.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Roteiro reconstruído e revisado",
+    "Pendências principais": "Conferir telas, gravar e editar."
+  },
+  {
+    "Categoria": "Reels",
+    "Peça": "REEL-002-setup-ou-ideia-de-trade.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Roteiro reconstruído e revisado",
+    "Pendências principais": "Conferir telas, gravar e editar."
+  },
+  {
+    "Categoria": "Reels",
+    "Peça": "REEL-003-um-aplicativo-varias-ferramentas.md",
+    "Origem presente": "Sim",
+    "Versão revisada no pacote": "Sim",
+    "Cópia original literal": "Sim",
+    "Status editorial": "Roteiro reconstruído e revisado",
+    "Pendências principais": "Conferir módulos, telas, gravar e editar."
+  }
+]

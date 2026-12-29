@@ -1,0 +1,26 @@
+{
+  "package": "price-action-master-posts-v1",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "01-posts/individual/POST-001-apresentacao-geral.md",
+      "bytes": 3574,
+      "sha256": "7bf75b9039322fca6e780e12a788df40dc465831eeac1d076038eb7903f18f6c"
+    },
+    {
+      "path": "AUDITORIA-EDITORIAL.md",
+      "bytes": 1090,
+      "sha256": "a09139f113ca1304f63d37086ccd2ff17203e71fb6ebfa0b17cd687a69dcf64e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1238,
+      "sha256": "06918d34818c95aa9fe2d4539f45b14967e40fa325fd90a6daba878f707a5e35"
+    },
+    {
+      "path": "source-original/POST-001-apresentacao-geral.md",
+      "bytes": 1622,
+      "sha256": "a3fe24f3c785e6a2556f30d31deffad0c840d02f09a0f341d5d2248f6dd26f5f"
+    }
+  ]
+}

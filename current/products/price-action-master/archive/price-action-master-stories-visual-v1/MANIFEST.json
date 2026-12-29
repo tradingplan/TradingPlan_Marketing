@@ -1,0 +1,15 @@
+{
+  "package": "price-action-master-stories-visual-v1",
+  "format": "PNG",
+  "dimensions": "1080x1920",
+  "story_count": 24,
+  "quiz_count": 6,
+  "sequence": [
+    "question",
+    "answer",
+    "context",
+    "cta"
+  ],
+  "source_images_modified": false,
+  "status": "visual draft; final brand review pending"
+}

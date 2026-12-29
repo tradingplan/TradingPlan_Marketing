@@ -1,0 +1,26 @@
+{
+  "package": "price-action-master-consolidation-audit-v1",
+  "version": "1.0.1",
+  "files": [
+    {
+      "path": "AUDITORIA-CONSOLIDACAO.md",
+      "bytes": 5422,
+      "sha256": "230a888b3fecaf3474f4cd65909320c3c9de2f65b02e7eab809cd118e8871a1b"
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 571,
+      "sha256": "0653e06891761126c243deeafeea3863b6cea390fc153b250af4ad98a38b3679"
+    },
+    {
+      "path": "MATRIZ-COBERTURA.csv",
+      "bytes": 1708,
+      "sha256": "38fe65b7ce5d37c6dfb17ddbb3f54521d35719725e009a8f4971f6d9f1a550bd"
+    },
+    {
+      "path": "MATRIZ-COBERTURA.json",
+      "bytes": 3767,
+      "sha256": "826a83fa16a7b9342a5444204fde5864bb65ecb8f3d2d71a94bb3a830f807530"
+    }
+  ]
+}

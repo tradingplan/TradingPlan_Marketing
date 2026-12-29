@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../tpc-marketing"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../TradingPlan_Marketing_Consolidado_v1"
+		}
+	],
+	"settings": {}
+}

@@ -1,0 +1,17 @@
+{
+  "package": "price-action-master-stories-corrected-v1",
+  "source_assets_reviewed": 14,
+  "distinct_quizzes": 6,
+  "deliverables": [
+    "QUIZ-01-DOJI.md",
+    "QUIZ-02-MARTELO.md",
+    "QUIZ-03-ENGOLFO-DE-ALTA.md",
+    "QUIZ-04-ESTRELA-DA-MANHA.md",
+    "QUIZ-05-ESTRELA-DA-NOITE.md",
+    "QUIZ-06-MARTELO-INVERTIDO.md",
+    "00-GUIA-DE-PRODUCAO.md",
+    "MATRIZ-DE-CORRECOES.csv"
+  ],
+  "status": "copy revised; graphic edits and final approval pending",
+  "original_assets_modified": false
+}

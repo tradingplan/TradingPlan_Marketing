@@ -1,0 +1,51 @@
+{
+  "package": "price-action-master-reels-v1",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "04-reels/individual/REEL-001-setup-quando-nao-operar.md",
+      "bytes": 4425,
+      "sha256": "6aa1e039833cc3f34d20ca2058bb816ad565b7290be98dee4008cceda8ca2c12"
+    },
+    {
+      "path": "04-reels/individual/REEL-002-setup-ou-ideia-de-trade.md",
+      "bytes": 4189,
+      "sha256": "341b0eeb8f3c5c5cd9fc14c47d12eb7b15668506c19b2af2b44b0e2b5e9eed1e"
+    },
+    {
+      "path": "04-reels/individual/REEL-003-um-aplicativo-varias-ferramentas.md",
+      "bytes": 5304,
+      "sha256": "9fb0d519218451ff0b73772db1d7d459f7314916e3f5163f8652d073a8312633"
+    },
+    {
+      "path": "AUDITORIA-EDITORIAL.md",
+      "bytes": 1796,
+      "sha256": "55cee8ffdc65fd17885bd09033620f19a76aadd495a83f84879d40989b0a83e0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1436,
+      "sha256": "6f9e50e4deaa14d68639f45abe5b14cd8a57f3719cd39357f4cbfae6bfda7ae7"
+    },
+    {
+      "path": "source-original/README-origem.md",
+      "bytes": 839,
+      "sha256": "f3540d0690794d8a57b64697e1ac96143a8127dd983cd5d9dcad1bd359810963"
+    },
+    {
+      "path": "source-original/REEL-001-setup-quando-nao-operar.md",
+      "bytes": 1672,
+      "sha256": "e48a66d998f9609dfd9ac1f921c712d6338dd5679b05d7423b5be36b3aa7f936"
+    },
+    {
+      "path": "source-original/REEL-002-setup-ou-ideia-de-trade.md",
+      "bytes": 1145,
+      "sha256": "43147a5deeba5fff47abc3d95befc5ec4c3ba9ff9cac63486dc817c57361495f"
+    },
+    {
+      "path": "source-original/REEL-003-um-aplicativo-varias-ferramentas.md",
+      "bytes": 1610,
+      "sha256": "a99446a6bb2973532aaae92bc27aa270fb9af945d72acecc369374a45aad6bcb"
+    }
+  ]
+}

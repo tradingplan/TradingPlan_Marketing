@@ -1,0 +1,22 @@
+﻿TRADINGPLAN MARKETING - AUDITORIA V2
+Data: 2026-12-28 19:44:01
+
+Arquivos inventariados: 824
+Arquivos com erro: 156
+Total de bytes inventariados: 17794188
+
+ARQUIVOS POR EXTENSAO:
+.md: 768
+.png: 21
+.csv: 21
+.zip: 9
+.txt: 2
+.ps1: 2
+.code-workspace: 1
+
+ARQUIVOS POR DIRETORIO PRINCIPAL:
+archive: 818
+auditar_estrutura.ps1: 1
+organizar_archive.ps1: 1
+reports: 3
+tpc-marketing.code-workspace: 1

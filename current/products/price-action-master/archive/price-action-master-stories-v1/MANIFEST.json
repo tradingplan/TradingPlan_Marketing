@@ -1,0 +1,26 @@
+{
+  "package": "price-action-master-stories-v1",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "02-stories/individual/STORIES-QUIZ-CANDLESTICKS.md",
+      "bytes": 9257,
+      "sha256": "893c314ef596970a3f231e6fae30addaa96bdad541d67c6d5efb39f4fd8156ea"
+    },
+    {
+      "path": "AUDITORIA-EDITORIAL.md",
+      "bytes": 1507,
+      "sha256": "2818f232644793c7212a31eac04d1195f7aca57d06347643b4acb518b90dab31"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1417,
+      "sha256": "be0c8e5e79bf84db5001c5d247909f46bcc83f3418278666b71b96bf3019992a"
+    },
+    {
+      "path": "source-original/STORIES-QUIZ-CANDLESTICKS.md",
+      "bytes": 2484,
+      "sha256": "1a8d59a3d7531dab3692b6d207b582c726fd75113e5654420d2a817c083b58d5"
+    }
+  ]
+}
