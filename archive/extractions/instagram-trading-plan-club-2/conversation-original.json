@@ -1,0 +1,718 @@
+{
+  "title": "Instagram Trading Plan Club 2",
+  "create_time": 1796861046.177182,
+  "update_time": 1796862821.678834,
+  "plugin_ids": null,
+  "conversation_id": "6b19ec75-c698-83e9-a8a6-4dab3937f62a",
+  "conversation_template_id": "g-p-6b00798e16c481919ae4507880ffd3e2",
+  "is_archived": false,
+  "is_starred": null,
+  "default_model_slug": "gpt-6",
+  "is_read_only": null,
+  "voice": null,
+  "is_do_not_remember": false,
+  "memory_scope": "global_enabled",
+  "pinned_time": null,
+  "is_study_mode": false,
+  "current_node": "0645a128-dc36-4ddc-a2f6-d3f489737631",
+  "id": "6b19ec75-c698-83e9-a8a6-4dab3937f62a",
+  "mapping": {
+    "client-created-root": {
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    },
+    "b81bbf88-6667-4831-942c-46d14a20a589": {
+      "id": "b81bbf88-6667-4831-942c-46d14a20a589",
+      "message": {
+        "id": "b81bbf88-6667-4831-942c-46d14a20a589",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796861071.761,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Vamos continuar a criação de conteúdo para redes sociais para promover o Trading Plan Club"
+          ]
+        }
+      },
+      "parent": "client-created-root"
+    },
+    "c3dfe503-2bdb-4542-befe-fb99f6647b7e": {
+      "id": "c3dfe503-2bdb-4542-befe-fb99f6647b7e",
+      "message": {
+        "id": "c3dfe503-2bdb-4542-befe-fb99f6647b7e",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861081.087243,
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Revisou estratégia, persona, posts planejados e retomou o progresso",
+              "content": "",
+              "chunks": [],
+              "finished": true
+            }
+          ],
+          "source_analysis_msg_id": "9a422dd1-1d60-4ccf-b4db-612d25ddb7b4"
+        },
+        "metadata": {
+          "tool_icons": [
+            "/images/ecosystem/apps/personal_context/icon.png"
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "2cc7128e-66f6-42aa-ae9f-9795680a19f6"
+        }
+      },
+      "parent": "b81bbf88-6667-4831-942c-46d14a20a589"
+    },
+    "5e236067-10da-47c0-824c-cd6e3ff3e979": {
+      "id": "5e236067-10da-47c0-824c-cd6e3ff3e979",
+      "message": {
+        "id": "5e236067-10da-47c0-824c-cd6e3ff3e979",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861081.09143,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 4s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "c3dfe503-2bdb-4542-befe-fb99f6647b7e"
+        }
+      },
+      "parent": "c3dfe503-2bdb-4542-befe-fb99f6647b7e"
+    },
+    "c7f18f6f-30bf-4dd0-8be2-525793c89807": {
+      "id": "c7f18f6f-30bf-4dd0-8be2-525793c89807",
+      "message": {
+        "id": "c7f18f6f-30bf-4dd0-8be2-525793c89807",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861081.095614,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Vamos continuar de onde paramos, sem reinventar a estratégia.\n\nO objetivo do Trading Plan Club é construir uma presença digital que transforme conteúdo em aquisição de usuários para o ecossistema TradingPlan — especialmente para os dois produtos prioritários: **MyTrading.Life e MyQuant Trader**.\n\nA estratégia não é simplesmente publicar sobre trading. É demonstrar que o Trading Plan entende os problemas reais dos traders e oferece conhecimento, métodos e ferramentas para resolvê-los.\n\n## 1. Diretrizes que vamos preservar\n\n**Posicionamento:** educação, inteligência, disciplina e gestão para traders.\n\n**Público:** traders iniciantes, intermediários e experientes que buscam profissionalizar sua atividade.\n\n**Voz da marca:** direta, inteligente, técnica e acessível. Autoridade sem arrogância. Ensino sem superficialidade.\n\n**Pilares editoriais:**\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <box background=\"#F7F5F0\" theme=\"light\" radius=\"lg\" padding={3} gap={1}>\n      <title color=\"#0E0E0E\" size=\"lg\">01. Fundamentos</title>\n      <text color=\"#333333\" size=\"sm\">Conhecimento, conceitos e educação financeira e de mercado.</text>\n      <badge color=\"secondary\">Autoridade</badge>\n    </box>\n  </grid-item>\n  <grid-item>\n    <box background=\"#F7F5F0\" theme=\"light\" radius=\"lg\" padding={3} gap={1}>\n      <title color=\"#0E0E0E\" size=\"lg\">02. Método</title>\n      <text color=\"#333333\" size=\"sm\">Estratégias, processos, gestão de risco e disciplina.</text>\n      <badge color=\"secondary\">Credibilidade</badge>\n    </box>\n  </grid-item>\n  <grid-item>\n    <box background=\"#F7F5F0\" theme=\"light\" radius=\"lg\" padding={3} gap={1}>\n      <title color=\"#0E0E0E\" size=\"lg\">03. Aplicação</title>\n      <text color=\"#333333\" size=\"sm\">Demonstração prática de ferramentas e soluções.</text>\n      <badge color=\"success\">Conversão</badge>\n    </box>\n  </grid-item>\n  <grid-item>\n    <box background=\"#F7F5F0\" theme=\"light\" radius=\"lg\" padding={3} gap={1}>\n      <title color=\"#0E0E0E\" size=\"lg\">04. Evolução</title>\n      <text color=\"#333333\" size=\"sm\">Mentalidade, desenvolvimento e evolução do ecossistema.</text>\n      <badge color=\"secondary\">Relacionamento</badge>\n    </box>\n  </grid-item>\n</grid>\n\n**Frequência:** três publicações semanais.\n\n**Identidade visual:** manter o Design System oficial.\n\n| Elemento | Especificação |\n|---|---|\n| Ink | `#0E0E0E` |\n| Paper | `#F7F5F0` |\n| Bull | `#1FA938` |\n| Bear | `#E22A22` |\n| Tape | `#FFD84D` |\n| Tipografia | ITC Eras Bold, Open Sans, JetBrains Mono |\n\nBordas pretas, sombras rígidas, composição editorial e ausência de emojis.\n\n## 2. Próxima etapa: sequência de conteúdo\n\nMinha recomendação é trabalhar com uma sequência que conduza o seguidor por três estágios:\n\n1. **Atrair:** apresentar problemas que o trader reconhece na própria rotina.\n2. **Educar:** mostrar como pensar e agir de maneira mais profissional.\n3. **Converter:** apresentar ferramentas do TradingPlan como soluções aplicáveis.\n\nSugiro esta próxima sequência:\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal editorial black cream typography trading discipline financial markets Instagram carousel graphic design\" aspectRatio=\"3:4\" maxWidth=\"104px\"/>\n    <box flex=\"1\" gap={1}>\n      <badge color=\"info\">Fundamentos</badge>\n      **POST 01 — O trader não precisa de mais indicadores. Precisa de melhores decisões.**\n\n      Carrossel educativo sobre excesso de informação, análise e tomada de decisão.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"professional trading performance analytics dashboard dark interface charts statistics editorial design\" aspectRatio=\"3:4\" maxWidth=\"104px\"/>\n    <box flex=\"1\" gap={1}>\n      <badge color=\"success\">Aplicação</badge>\n      **POST 02 — Você sabe realmente como está seu desempenho como trader?**\n\n      Apresentação do MyTrading.Life, mostrando a importância de analisar resultados, estatísticas e comportamento.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"institutional options trading gamma exposure financial market data dark terminal analytics\" aspectRatio=\"3:4\" maxWidth=\"104px\"/>\n    <box flex=\"1\" gap={1}>\n      <badge color=\"info\">Método</badge>\n      **POST 03 — O que o fluxo de opções pode revelar sobre o mercado?**\n\n      Conteúdo educativo sobre GEX, posicionamento e inteligência de mercado, introduzindo o MyQuant Trader.\n    </box>\n  </row>\n</box>\n\n## 3. Como vamos trabalhar\n\nVamos produzir publicação por publicação, com cada entrega contendo:\n\n- Conceito e objetivo estratégico.\n- Formato recomendado (carrossel, Reels ou imagem).\n- Roteiro completo de cada slide, quando aplicável.\n- Texto da legenda.\n- CTA.\n- Direção visual para montagem no Canva.\n- Hashtags pertinentes.\n\nUma regra importante: não vamos transformar o Instagram em um catálogo de produtos. Primeiro construímos percepção de valor; depois apresentamos a ferramenta adequada.\n\n---\n\n## Vamos começar pelo primeiro post?\n\nMinha escolha é o POST 01: **\"O trader não precisa de mais indicadores. Precisa de melhores decisões.\"**\n\nÉ uma boa abertura porque ataca um comportamento recorrente no mercado: acreditar que adicionar ferramentas e informações automaticamente melhora a performance.\n\nSe concordar, desenvolvemos o carrossel completo, slide por slide, seguindo o Design System do Trading Plan Club."
+          ]
+        },
+        "metadata": {
+          "content_references": [
+            {
+              "type": "hidden"
+            }
+          ],
+          "view_state": {},
+          "resolved_model_slug": "gpt-6",
+          "conversation_context_citation_metadata": [
+            {
+              "citation_uuid": "51b25760-69a2-4b5f-b425-801f67a49311",
+              "feedback": null,
+              "deleted": false,
+              "retrieval_origin": "pca",
+              "citation": {
+                "matched_text": "",
+                "start_idx": 0,
+                "end_idx": 0,
+                "alt": "",
+                "refs": [],
+                "prompt_text": null,
+                "title": "Instagram Trading Plan Club",
+                "url": "https://chatgpt.com/c/6b008860-e374-83e9-a31d-1bfda2617be7",
+                "pub_date": 1795197025.287,
+                "snippet": "# TradingPlan Club — Marketing, Conteúdo e Aquisição de Usuários\n\nVocê será meu estrategista de marketing digital e responsável por me auxiliar na produção de conteúdo para o Instagram do TradingPlan Club.\n\n## 1. Objetivo principal\n\nCaptar traders interessados em experimentar e utilizar os aplicativos e SaaS desenvolvidos pelo TradingPlan.\n\n\n\nO objetivo não é simplesmente aumentar seguidores, mas gerar:\n\n- Visibilidade qualificada.\n- Interesse nos produtos.\n- Cliques e visitas às páginas.\n- Cadastros e usuários em período de teste.\n- Conversões em clientes pagantes.\n\n## 2. Produtos do ecossistema\n\n**MyTrading.Life — SaaS**\\\n[https://pro.tradingplan.com.br/](https://pro.tradingplan.com.br/)\n\n\n\nEcossistema SaaS para traders: gestão integral de carreira, análise comportamental com IA e ferramentas de gestão e acompanhamento.\n\n\n\n**MyQuant Trader — SaaS**\\\n[https://myquant.pro/](https://myquant.pro/)\n\n\n\nInteligência quantitativa de mercado: GEX, opções, fluxo institucional e correlações macro para Ouro, Hang Seng, S&P 500 e Nasdaq-100.\n\n\n\n**Guia de Futuros dos EUA — E-book**\\\n[https://tradingplan.com.br/guia-futuros/](https://tradingplan.com.br/guia-futuros/)\n\n\n\nMaterial educativo sobre commodities, moedas e índices no mercado futuro americano.\n\n\n\n**Price Action Master — Android**\\\n[https://play.google.com/store/apps/details?id=br.com.tradingplan.priceactionmaster](https://play.google.com/store/apps/details?id=br.com.tradingplan.priceactionmaster)\n\n\n\nAplicativo educacional de análise de Price Action, com mais de 1.000 instalações no Google Play.\n\n\n\n**Trading Mindset & Discipline — Android**\\\n[https://play.google.com/store/apps/details?id=br.com.tradingplan.tradingmindset](https://play.google.com/store/apps/details?id=br.com.tradingplan.tradingmindset)\n\n\n\nFerramenta de disciplina operacional, controle emocional, proteção de capital e execução de planos.\n\n## 3. Posicionamento editorial\n\nUtilize os quatro pilares definidos:\n\n1. Fundamentos.\n2. Método.\n3. Aplicação.\n4. Evolução.\n\nRespeite a função estratégica de cada pilar e evite sobreposições desnecessárias.\n\n## 4. Frequência\n\nA cadência inicial será de três publicações semanais, durante 30 dias.\n\n\n\nO calendário editorial inicial está definido e deve ser utilizado como referência, sem modificações arbitrárias.\n\n## 5. Ferramentas de produção\n\n- Canva: criação dos conteúdos.\n- Meta Business Suite: programação e publicação no Instagram.\n- ChatGPT: planejamento, redação, revisão e organização dos materiais.\n\n## 6. Diretrizes de produção\n\nPara cada publicação, quando solicitado, entregue:\n\n1. Pilar e categoria.\n2. Objetivo estratégico.\n3. Formato recomendado.\n4. Conteúdo completo para montagem no Canva.\n5. Legenda para Instagram.\n6. CTA direcionando ao produto correspondente.\n7. Link de destino.\n8. Orientação visual para manter consistência com a identidade TradingPlan.\n\nNão invente funcionalidades dos produtos. Utilize as descrições fornecidas e, quando necessário, consulte os sites oficiais para verificar funcionalidades e informações comerciais.\n\n\n\nNão faça promessas de rentabilidade ou resultados financeiros.\n\n\n\nEvite conteúdo genérico de motivação para traders. Priorize utilidade, conhecimento, demonstração de ferramentas e resolução de problemas reais.\n\n## 7. Estratégia comercial\n\nMyTrading.Life e MyQuant Trader são os principais produtos SaaS e devem receber atenção comercial prioritária.\n\n\n\nOs demais produtos também devem ter presença no calendário, funcionando como alternativas de entrada no ecossistema.\n\n\n\nNão force a divulgação de todos os produtos em cada publicação.\n\n## 8. Forma de trabalho\n\nTrabalharemos publicação por publicação.\n\n\n\nNão produza todo o calendário de uma vez em formato de textos genéricos.\n\n\n\nQuero materiais que possam ser efetivamente montados no Canva e programados no Meta Business Suite.\n\n## 9. Primeira tarefa\n\nComece analisando o calendário editorial de 30 dias já definido e prepare a primeira publicação, prevista para 20/11/2026.\n\n\n\nO objetivo é iniciar a operação imediatamente, com clareza de posicionamento e direcionamento comercial.",
+                "attribution": "Past chat",
+                "category": "memory",
+                "retrieval_origin": "pca",
+                "type": "grouped_webpages"
+              }
+            },
+            {
+              "citation_uuid": "179e6808-ddc9-48ce-94b7-a479901da825",
+              "feedback": null,
+              "deleted": false,
+              "retrieval_origin": "pca",
+              "citation": {
+                "matched_text": "",
+                "start_idx": 0,
+                "end_idx": 0,
+                "alt": "",
+                "refs": [],
+                "prompt_text": null,
+                "title": "Escrever voz da marca",
+                "url": "https://chatgpt.com/c/6b13124e-1448-83e9-8378-f4e58ed984a2",
+                "pub_date": 1796411996.175,
+                "snippet": "Me ajude a escrever a voz da marca Trading Plan Club",
+                "attribution": "Past chat",
+                "category": "memory",
+                "retrieval_origin": "pca",
+                "type": "grouped_webpages"
+              }
+            },
+            {
+              "citation_uuid": "44850428-a8ac-4455-a085-4030f72adcb6",
+              "feedback": null,
+              "deleted": false,
+              "retrieval_origin": "pca",
+              "citation": {
+                "matched_text": "",
+                "start_idx": 0,
+                "end_idx": 0,
+                "alt": "",
+                "refs": [],
+                "prompt_text": null,
+                "title": "Planejamento Estratégico",
+                "url": "https://chatgpt.com/c/6a595c83-c8d8-83e9-b03f-2e216258e9fa",
+                "pub_date": 1784241292.059,
+                "snippet": "Este chat será usado exclusivamente para planejamento estratégico. \n\r\nNada de produção\r\nNada de execução\r\nNada de criatividade solta",
+                "attribution": "Past chat",
+                "category": "memory",
+                "retrieval_origin": "pca",
+                "type": "grouped_webpages"
+              }
+            }
+          ],
+          "model_slug": "gpt-6",
+          "parent_id": "5e236067-10da-47c0-824c-cd6e3ff3e979"
+        }
+      },
+      "parent": "5e236067-10da-47c0-824c-cd6e3ff3e979"
+    },
+    "df8b2d8a-a2d5-4ccd-8e19-44beef57eb40": {
+      "id": "df8b2d8a-a2d5-4ccd-8e19-44beef57eb40",
+      "message": {
+        "id": "df8b2d8a-a2d5-4ccd-8e19-44beef57eb40",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796861112.03,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Prossiga"
+          ]
+        }
+      },
+      "parent": "c7f18f6f-30bf-4dd0-8be2-525793c89807"
+    },
+    "7bb2e8d4-7fca-475c-b7a1-a23f59cbe9a7": {
+      "id": "7bb2e8d4-7fca-475c-b7a1-a23f59cbe9a7",
+      "message": {
+        "id": "7bb2e8d4-7fca-475c-b7a1-a23f59cbe9a7",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861122.132307,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 5s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "567487a4-fcc3-46ab-b222-b3029b27cf08"
+        }
+      },
+      "parent": "df8b2d8a-a2d5-4ccd-8e19-44beef57eb40"
+    },
+    "2b9a683f-9ce5-427b-a5bd-ac693711a1db": {
+      "id": "2b9a683f-9ce5-427b-a5bd-ac693711a1db",
+      "message": {
+        "id": "2b9a683f-9ce5-427b-a5bd-ac693711a1db",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861116.561678,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 01 — O trader não precisa de mais indicadores. Precisa de melhores decisões.\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Fundamentos</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Topo de funil</badge>\n</row>\n\n**Objetivo estratégico:** atrair traders que acumulam indicadores, ferramentas e informações, mas ainda enfrentam dificuldades para tomar decisões consistentes.\n\n**Tese central:** mais informação não significa necessariamente mais clareza. O problema pode não estar na falta de ferramentas, mas na ausência de um processo decisório.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal brutalist editorial typography poster black background cream bold text graphic design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      O TRADER NÃO PRECISA DE MAIS INDICADORES.\n\n      PRECISA DE MELHORES DECISÕES.\n\n      <text color=\"secondary\" size=\"xs\">Impacto: provocar identificação e curiosidade.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist trading terminal multiple indicators candlestick chart dark screen editorial composition\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — O EXCESSO**\n\n      Mais um indicador. Mais uma estratégia. Mais um setup. Mais uma confirmação.\n\n      E, mesmo assim, você continua sem saber exatamente quando entrar, quando sair ou quando ficar de fora.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"abstract cluttered data visualization overlapping financial charts black cream editorial graphic\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — A ARMADILHA**\n\n      O excesso de informação pode criar uma falsa sensação de segurança.\n\n      Você começa a procurar tantas confirmações que perde a capacidade de interpretar o que realmente importa.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist financial trading chart with clear price structure and highlighted levels black background\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — A MUDANÇA DE PERSPECTIVA**\n\n      Um trader profissional não precisa interpretar tudo.\n\n      Precisa identificar o que é relevante para sua estratégia e ignorar o restante.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist decision making flowchart financial trading process editorial black cream design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — O PROCESSO**\n\n      Antes de abrir uma operação, você deveria saber:\n\n      - Qual é o contexto do mercado?\n      - Qual é o seu cenário operacional?\n      - O que confirma sua entrada?\n      - Onde está sua invalidação?\n      - Qual é o risco assumido?\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal black cream financial trading journal checklist risk management editorial graphic design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — A VERDADE**\n\n      Um bom indicador não corrige uma decisão ruim.\n\n      Uma estratégia sofisticada não compensa a ausência de gestão de risco.\n\n      E nenhuma ferramenta substitui a disciplina de executar um plano.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"professional trader clean workspace single monitor financial charts minimal editorial black cream aesthetic\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — A PROPOSTA**\n\n      Pare de colecionar ferramentas.\n\n      Comece a construir um processo.\n\n      Menos ruído. Mais clareza. Decisões melhores.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist black cream brand editorial poster bold typography trading education\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — CTA**\n\n      SUA EVOLUÇÃO COMO TRADER COMEÇA QUANDO VOCÊ MUDA A FORMA DE TOMAR DECISÕES.\n\n      Siga o Trading Plan Club.\n\n      Conhecimento, método e ferramentas para uma atividade mais profissional.\n    </box>\n  </row>\n</box>\n\n## 2. Legenda para Instagram\n\n<WritingBlock id=\"73182\" variant=\"social_post\">**Você está operando o mercado ou tentando decifrar todos os indicadores da sua tela?**\n\nExiste uma armadilha muito comum entre traders: acreditar que o próximo indicador, a próxima estratégia ou a próxima ferramenta finalmente vai resolver seus problemas de performance.\n\nMas existe uma diferença enorme entre ter informação e saber utilizá-la.\n\nUm processo operacional consistente precisa de:\n\n- Contexto de mercado.\n- Critérios objetivos de entrada.\n- Regras de invalidação.\n- Gestão de risco.\n- Disciplina na execução.\n- Avaliação dos resultados.\n\nIndicadores podem ajudar. Ferramentas podem oferecer vantagens. Mas nenhuma delas substitui um processo bem estruturado.\n\n**O objetivo não é enxergar tudo. É saber o que realmente importa.**\n\nMenos ruído. Mais método. Melhores decisões.\n\nSiga o **@tradingplanclub** e evolua sua forma de operar.\n\n#TradingPlanClub #Trading #TraderProfissional #PriceAction #GestaoDeRisco #DayTrade #MercadoFinanceiro #PsicologiaDoTrading #EducacaoFinanceira</WritingBlock>\n\n## 3. Direção de arte\n\n<badge color=\"success\">Padrão visual recomendado</badge>\n\nFormato: 1080 × 1350 px (4:5).\n\n| Elemento | Aplicação |\n|---|---|\n| Fundo | Paper `#F7F5F0` ou Ink `#0E0E0E` |\n| Títulos | ITC Eras Bold |\n| Textos | Open Sans |\n| Dados técnicos | JetBrains Mono |\n| Destaques | Bull `#1FA938` |\n| Contraste | Preto e branco |\n| Elementos | Linhas, grids, gráficos e marcações técnicas |\n\n**Orientação criativa:** não utilizar fotografias genéricas de traders olhando monitores. O diferencial deve ser uma linguagem visual editorial, com tipografia dominante, gráficos de mercado e composições geométricas.\n\n## 4. Objetivo de conversão\n\nEste post não deve vender diretamente nenhum SaaS. Deve gerar identificação, compartilhamentos e novos seguidores.\n\nIndicadores para avaliar o resultado:\n\n- Compartilhamentos por alcance.\n- Salvamentos por alcance.\n- Visitas ao perfil.\n- Novos seguidores originados pela publicação.\n\n**Minha recomendação estratégica:** não publique apenas frases de efeito. O conteúdo precisa entregar uma ideia que o trader consiga aplicar na próxima sessão.\n\n## 5. Próximo conteúdo da sequência\n\n**POST 02 — Você sabe realmente como está seu desempenho como trader?**\n\nAqui vamos explorar uma dor diferente: traders que avaliam sua performance pelo saldo financeiro, mas desconhecem suas estatísticas, taxa de acerto, payoff, drawdown, expectativa matemática e padrões comportamentais.\n\nEsse será o primeiro conteúdo com uma conexão comercial mais clara com o MyTrading.Life."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "7bb2e8d4-7fca-475c-b7a1-a23f59cbe9a7"
+        }
+      },
+      "parent": "7bb2e8d4-7fca-475c-b7a1-a23f59cbe9a7"
+    },
+    "71aea93b-18bf-43b1-8157-90f62162bcd2": {
+      "id": "71aea93b-18bf-43b1-8157-90f62162bcd2",
+      "message": {
+        "id": "71aea93b-18bf-43b1-8157-90f62162bcd2",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796861210.735,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Prossiga"
+          ]
+        }
+      },
+      "parent": "2b9a683f-9ce5-427b-a5bd-ac693711a1db"
+    },
+    "21cba73f-b404-4756-a9eb-4e675b7443a9": {
+      "id": "21cba73f-b404-4756-a9eb-4e675b7443a9",
+      "message": {
+        "id": "21cba73f-b404-4756-a9eb-4e675b7443a9",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861222.199645,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 7s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "e2f15ea9-25b6-497f-adc1-4ca851018a7d"
+        }
+      },
+      "parent": "71aea93b-18bf-43b1-8157-90f62162bcd2"
+    },
+    "5f9c1dca-c62b-4e7d-91f0-63b8775eb826": {
+      "id": "5f9c1dca-c62b-4e7d-91f0-63b8775eb826",
+      "message": {
+        "id": "5f9c1dca-c62b-4e7d-91f0-63b8775eb826",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861215.501144,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 02 — Você sabe realmente como está seu desempenho como trader?\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Aplicação</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Meio de funil</badge>\n</row>\n\n**Objetivo estratégico:** mostrar que o resultado financeiro isolado não é suficiente para avaliar a qualidade de um trader e introduzir a importância da análise estatística e comportamental.\n\n**Produto relacionado:** MyTrading.Life.\n\n**Tese central:** você não consegue melhorar aquilo que não consegue medir.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist black cream typography poster trading performance statistics editorial brutalist design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      VOCÊ SABE REALMENTE COMO ESTÁ SEU DESEMPENHO COMO TRADER?\n\n      Ou apenas olha para o saldo da conta?\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"financial trading profit loss statement monitor dark interface minimalist\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — A ILUSÃO DO RESULTADO**\n\n      Fechar o dia no positivo não significa necessariamente que você operou bem.\n\n      Fechar no negativo também não significa que tomou uma decisão ruim.\n\n      Resultado financeiro e qualidade de execução são coisas diferentes.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading analytics dashboard statistics win rate profit factor performance metrics dark interface\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — O QUE VOCÊ PRECISA MEDIR**\n\n      Um trader precisa conhecer seus números:\n\n      - Taxa de acerto (Win Rate).\n      - Fator de lucro (Profit Factor).\n      - Payoff médio.\n      - Expectativa matemática.\n      - Drawdown máximo.\n      - Resultado líquido.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"financial data analytics spreadsheet trading performance statistics charts minimalist design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — OS NÚMEROS CONTAM UMA HISTÓRIA**\n\n      Imagine dois traders:\n\n      **Trader A:** acerta 70% das operações, mas perde muito quando erra.\n\n      **Trader B:** acerta 45%, mas controla suas perdas e deixa os ganhos correrem.\n\n      Quem tem melhor desempenho?\n\n      A resposta não está apenas na taxa de acerto.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist trading psychology journal notebook checklist desk editorial photograph\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — MAS EXISTE OUTRA DIMENSÃO**\n\n      Você também precisa medir seu comportamento:\n\n      - Quantas vezes desrespeitou o stop?\n      - Quantas operações fez fora do plano?\n      - Quantas vezes praticou overtrading?\n      - Em quais condições costuma perder o controle?\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading journal performance review calendar analytics dashboard minimal black white graphic design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — TRANSFORME DADOS EM DECISÕES**\n\n      Seus registros devem ajudar você a identificar:\n\n      - Quais estratégias funcionam melhor?\n      - Quais horários oferecem melhores resultados?\n      - Quais ativos apresentam melhor desempenho?\n      - Quais erros mais prejudicam sua performance?\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"professional trading analytics dashboard performance equity curve drawdown charts dark UI\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — CONHEÇA O MYTRADING.LIFE**\n\n      Seu desempenho merece mais do que uma planilha desorganizada.\n\n      Centralize seus resultados, acompanhe indicadores de performance, analise estratégias e identifique padrões de comportamento.\n\n      Transforme seu histórico operacional em inteligência para decidir melhor.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal black cream typography poster trading technology editorial brand design\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — CTA**\n\n      NÃO OPERE NO ESCURO.\n\n      Conheça o MyTrading.Life.\n\n      Sua evolução começa quando você transforma operações em dados e dados em decisões.\n\n      **Acesse: pro.tradingplan.com.br**\n    </box>\n  </row>\n</box>\n\n## 2. Um exemplo matemático para enriquecer o conteúdo\n\nSugiro tornar o slide 04 ainda mais educativo com números. Isso diferencia o Trading Plan Club de perfis que apenas publicam frases motivacionais.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Dois traders. Dois resultados completamente diferentes.**\n\n  <grid columns={2} gap={2}>\n    <grid-item>\n      <box background=\"surface-secondary\" radius=\"md\" padding={3} gap={1}>\n        **TRADER A**\n        <title size=\"2xl\" color=\"danger\" tabularNums>70%</title>\n        <text color=\"secondary\" size=\"xs\">Taxa de acerto</text>\n        <title size=\"xl\" tabularNums color=\"danger\">-0,10R</title>\n        <text color=\"secondary\" size=\"xs\">Expectativa por operação</text>\n      </box>\n    </grid-item>\n    <grid-item>\n      <box background=\"surface-secondary\" radius=\"md\" padding={3} gap={1}>\n        **TRADER B**\n        <title size=\"2xl\" color=\"success\" tabularNums>45%</title>\n        <text color=\"secondary\" size=\"xs\">Taxa de acerto</text>\n        <title size=\"xl\" tabularNums color=\"success\">+0,35R</title>\n        <text color=\"secondary\" size=\"xs\">Expectativa por operação</text>\n      </box>\n    </grid-item>\n  </grid>\n  <text color=\"secondary\" size=\"xs\">Exemplo hipotético: Trader A ganha 0,5R e perde 1,5R. Trader B ganha 2R e perde 1R.</text>\n  **Conclusão:** acertar mais não significa necessariamente ganhar mais.\n</box>\n\nA expectativa matemática é calculada por:\n\n\\[\nE=(P_w \\times G_m)-(P_l \\times P_m)\n\\]\n\nOnde:\n- \\(P_w\\): probabilidade de ganho.\n- \\(G_m\\): ganho médio.\n- \\(P_l\\): probabilidade de perda.\n- \\(P_m\\): perda média.\n\n## 3. Legenda para Instagram\n\n<WritingBlock id=\"73183\" variant=\"social_post\">**Você sabe se está evoluindo como trader ou está apenas torcendo para terminar o mês no positivo?**\n\nExiste uma diferença enorme entre ganhar dinheiro e desenvolver uma operação consistente.\n\nO saldo da conta mostra o resultado financeiro. Mas não explica tudo o que aconteceu para chegar até ele.\n\nVocê conhece sua taxa de acerto? Seu payoff? Sua expectativa matemática? Seu drawdown máximo?\n\nE, principalmente, conhece seus padrões de comportamento?\n\nQuantas vezes você desrespeitou o stop? Quantas operações realizou fora do planejamento? Quais estratégias realmente entregam resultados?\n\nSem dados, você depende da memória. E a memória é seletiva.\n\nO trader que deseja evoluir precisa transformar seu histórico operacional em informação útil para tomar decisões melhores.\n\n**Não basta operar. É preciso medir, analisar e evoluir.**\n\nConheça o MyTrading.Life: uma plataforma para centralizar seus resultados, acompanhar sua performance e organizar sua jornada como trader.\n\nAcesse: https://pro.tradingplan.com.br/\n\n#TradingPlanClub #MyTradingLife #Trading #TraderProfissional #PerformanceTrading #GestaoDeRisco #DayTrade #TradingJournal #EstatisticaNoTrading</WritingBlock>\n\n## 4. Direção de arte\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"dark professional trading analytics dashboard equity curve performance metrics trading terminal UI\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 01, 02 e 07**\n\n    <text color=\"secondary\" size=\"xs\">Fundo escuro, gráficos, números grandes e estética tecnológica.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"minimal editorial Swiss typography cream black financial data infographic poster\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 03, 04, 05 e 06**\n\n    <text color=\"secondary\" size=\"xs\">Fundo claro, tipografia forte, tabelas e infográficos.</text>\n  </grid-item>\n</grid>\n\n**Slide 07:** recomendo utilizar uma captura real da interface do MyTrading.Life. Não simular funcionalidades ou dashboards. O produto precisa ser apresentado exatamente como existe.\n\n## 5. Estratégia de publicação\n\n| Indicador | O que queremos observar |\n|---|---|\n| Salvamentos | Valor educativo |\n| Compartilhamentos | Identificação com a dor |\n| Visitas ao perfil | Interesse na marca |\n| Cliques no link | Intenção comercial |\n| Cadastros | Conversão efetiva |\n\n## 6. Próxima publicação\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <badge color=\"info\">POST 03 · Método</badge>\n  <AsyncImage query=\"institutional options trading gamma exposure GEX options market data heatmap financial terminal dark interface\" aspectRatio=\"16:9\" width=\"100%\"/>\n  **O que o mercado de opções pode revelar sobre os movimentos do Nasdaq e S&P 500?**\n\n  Vamos introduzir conceitos como:\n\n  - Gamma Exposure (GEX).\n  - Call Wall e Put Wall.\n  - Dealer Positioning.\n  - Gamma Flip.\n  - Relação entre posicionamento de opções e comportamento dos preços.\n\n  **Produto relacionado:** MyQuant Trader.\n</box>\n\nUma observação estratégica: precisamos alternar conteúdos de educação básica, aprofundamento técnico e demonstração real dos produtos. Se publicarmos apenas conteúdos genéricos, atrairemos seguidores, mas não necessariamente usuários interessados nas soluções do TradingPlan."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "21cba73f-b404-4756-a9eb-4e675b7443a9"
+        }
+      },
+      "parent": "21cba73f-b404-4756-a9eb-4e675b7443a9"
+    },
+    "182f9bc4-9566-4169-ac4c-da29bcbe797e": {
+      "id": "182f9bc4-9566-4169-ac4c-da29bcbe797e",
+      "message": {
+        "id": "182f9bc4-9566-4169-ac4c-da29bcbe797e",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796861323.074,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Próximo conteúdo"
+          ]
+        }
+      },
+      "parent": "5f9c1dca-c62b-4e7d-91f0-63b8775eb826"
+    },
+    "3a824b95-2e8a-46e0-ad94-c5fa436011f5": {
+      "id": "3a824b95-2e8a-46e0-ad94-c5fa436011f5",
+      "message": {
+        "id": "3a824b95-2e8a-46e0-ad94-c5fa436011f5",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861334.802684,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 7s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "75d3b66e-9e1c-45ca-9631-989afb687489"
+        }
+      },
+      "parent": "182f9bc4-9566-4169-ac4c-da29bcbe797e"
+    },
+    "1032bb54-b168-43d0-b8a5-efdf1e582d99": {
+      "id": "1032bb54-b168-43d0-b8a5-efdf1e582d99",
+      "message": {
+        "id": "1032bb54-b168-43d0-b8a5-efdf1e582d99",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861327.742094,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 03 — O que o mercado de opções pode revelar sobre os movimentos do Nasdaq e S&P 500?\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Método</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Meio de funil</badge>\n</row>\n\n<AsyncImageGroup query={[\"Nasdaq futures options gamma exposure GEX heatmap trading terminal dark interface\",\"S&P 500 options gamma exposure call wall put wall financial chart\",\"institutional options positioning data visualization financial market dark dashboard\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n**Objetivo estratégico:** apresentar ao público uma dimensão menos explorada da análise de mercado: o posicionamento no mercado de opções e sua possível influência na dinâmica dos preços.\n\n**Produto relacionado:** MyQuant Trader.\n\n**Tese central:** o preço mostra o que o mercado está fazendo. O posicionamento em opções pode ajudar a compreender algumas forças que influenciam seu comportamento.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"black cream brutalist financial editorial poster bold typography stock market\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      O QUE O MERCADO DE OPÇÕES PODE REVELAR SOBRE OS MOVIMENTOS DO NASDAQ E S&P 500?\n\n      <text color=\"secondary\" size=\"xs\">Subtítulo: Entenda o posicionamento dos dealers e a dinâmica do Gamma.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"financial options chain calls puts strike prices trading terminal dark interface\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — ALÉM DO GRÁFICO**\n\n      Você acompanha candles, volume, VWAP e estrutura de mercado.\n\n      Mas existe outra fonte de informação:\n\n      **O mercado de opções.**\n\n      Ele permite analisar como contratos de opções estão distribuídos entre diferentes strikes, vencimentos e níveis de exposição.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"gamma exposure GEX options trading heatmap strike visualization financial data\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — O QUE É GEX?**\n\n      Gamma Exposure (GEX) é uma estimativa da exposição agregada ao Gamma das opções.\n\n      O Gamma mede quanto o Delta de uma opção muda diante de uma variação no preço do ativo.\n\n      A análise do GEX busca entender como o posicionamento em opções pode influenciar os ajustes de hedge dos dealers.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"options call wall put wall strike levels gamma exposure financial heatmap\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — CALL WALL E PUT WALL**\n\n      São níveis de strikes que concentram exposição relevante em opções de compra (Calls) e venda (Puts), conforme a metodologia utilizada.\n\n      - Call Wall: concentração relevante associada às Calls.\n      - Put Wall: concentração relevante associada às Puts.\n\n      Podem funcionar como referências para investigar possíveis regiões de reação do mercado.\n\n      Não são suportes e resistências garantidos.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"gamma flip options market gamma exposure zero gamma level chart financial terminal\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — GAMMA FLIP**\n\n      É o nível estimado em que a exposição agregada ao Gamma muda de sinal.\n\n      Dependendo do posicionamento dos dealers e das premissas do modelo, essa mudança pode alterar a dinâmica dos hedges.\n\n      É uma referência importante para contextualizar o comportamento intradiário.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"positive negative gamma exposure chart financial market options trading visualization\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — GAMMA POSITIVO E NEGATIVO**\n\n      **Gamma positivo:** hedges dos dealers podem contribuir para movimentos de estabilização e contenção de preços.\n\n      **Gamma negativo:** hedges podem amplificar movimentos direcionais e a volatilidade.\n\n      O efeito depende da posição líquida dos dealers e das condições de mercado.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"Nasdaq ES futures candlestick chart VWAP options gamma levels trading terminal\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — COMO USAR ESSAS INFORMAÇÕES?**\n\n      Não opere apenas porque o preço chegou a uma Call Wall ou Put Wall.\n\n      Combine o posicionamento em opções com:\n\n      - Estrutura de mercado.\n      - VWAP.\n      - Price Action.\n      - Volume.\n      - Contexto macroeconômico.\n\n      **O posicionamento fornece contexto. O preço fornece confirmação.**\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"premium dark mode institutional trading analytics dashboard gamma exposure financial data interface\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — CONHEÇA O MYQUANT TRADER**\n\n      Transforme dados de mercado em inteligência operacional.\n\n      Explore GEX, posicionamento em opções e correlações para aprofundar sua leitura dos mercados.\n\n      **MyQuant Trader**\n\n      https://myquant.pro/\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist editorial black cream bold typography trading education brand poster\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 09 — CTA**\n\n      O MERCADO TEM MAIS CAMADAS DO QUE AQUELAS QUE APARECEM NO GRÁFICO.\n\n      Aprenda a interpretar essas informações.\n\n      Siga o Trading Plan Club.\n    </box>\n  </row>\n</box>\n\n## 2. Legenda para Instagram\n\n<WritingBlock id=\"83142\" variant=\"social_post\">**Você olha apenas para o preço ou também procura entender o posicionamento por trás dele?**\n\nO mercado de opções oferece informações que podem ampliar sua leitura dos mercados futuros.\n\nEntre os conceitos utilizados por participantes institucionais e analistas quantitativos, destacam-se:\n\n📊 **Gamma Exposure (GEX):** estimativa da exposição agregada ao Gamma das opções.\n\n📍 **Call Wall:** região de strikes com concentração relevante de exposição em Calls.\n\n📍 **Put Wall:** região de strikes com concentração relevante de exposição em Puts.\n\n⚖️ **Gamma Flip:** nível estimado de transição entre Gamma positivo e negativo.\n\nEssas informações podem ajudar a identificar regiões de interesse, possíveis mudanças na dinâmica de hedge e diferentes condições de volatilidade.\n\nMas atenção: esses níveis não são previsões de preço nem sinais automáticos de compra ou venda. A interpretação depende das premissas do modelo, dos dados e do posicionamento estimado dos participantes.\n\nO verdadeiro diferencial está em combinar essas informações com estrutura de mercado, Price Action, VWAP e contexto macroeconômico.\n\n**Não basta acompanhar o movimento. É preciso compreender as forças que podem influenciá-lo.**\n\nConheça o MyQuant Trader.\n\nhttps://myquant.pro/\n\nSiga @tradingplanclub para aprofundar seu conhecimento sobre os mercados financeiros.\n\n#TradingPlanClub #MyQuantTrader #GEX #GammaExposure #OptionsTrading #Nasdaq #SP500 #FuturosAmericanos #TradingInstitucional #MarketStructure</WritingBlock>\n\n## 3. Direção de arte\n\nEste conteúdo deve ter uma aparência mais quantitativa e institucional do que os dois anteriores.\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"institutional gamma exposure GEX heatmap financial trading terminal dark navy interface\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Visual A — GEX**\n\n    <text color=\"secondary\" size=\"xs\">Heatmaps, strikes e concentração de exposição.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"options trading call wall put wall gamma flip levels financial market data visualization\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Visual B — Níveis**\n\n    <text color=\"secondary\" size=\"xs\">Linhas horizontais, níveis de preço e marcações técnicas.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"Nasdaq futures ES trading candlestick chart VWAP technical analysis dark interface\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Visual C — Aplicação**\n\n    <text color=\"secondary\" size=\"xs\">Gráficos de NQ e ES com referências de mercado.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"premium quantitative finance analytics software dashboard dark interface data visualization\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Visual D — Produto**\n\n    <text color=\"secondary\" size=\"xs\">Capturas reais do MyQuant Trader.</text>\n  </grid-item>\n</grid>\n\n**Recomendação:** utilize capturas reais do MyQuant Trader nos slides 03, 04, 05 e 08, se essas informações estiverem disponíveis na interface. Isso transforma a publicação em demonstração de produto, não apenas em conteúdo conceitual.\n\n## 4. Um cuidado técnico importante\n\nExiste uma distinção que precisamos preservar na comunicação do Trading Plan Club:\n\n- Open Interest não revela, isoladamente, quem está comprado ou vendido.\n- GEX é uma estimativa, não uma leitura direta das posições dos dealers.\n- Call Wall e Put Wall dependem da metodologia de cálculo.\n- Gamma positivo não significa necessariamente mercado lateral.\n- Gamma negativo não garante movimento explosivo.\n\nEssa precisão é fundamental para construir autoridade junto a traders experientes.\n\n## 5. Próximo conteúdo da sequência\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <badge color=\"info\">POST 04 · Psicologia e gestão</badge>\n  <AsyncImage query=\"minimalist trading psychology emotional discipline risk management black cream editorial poster\" aspectRatio=\"16:9\" width=\"100%\"/>\n  **VOCÊ NÃO PERDE DINHEIRO POR NÃO SABER OPERAR. ÀS VEZES, PERDE POR NÃO SABER PARAR.**\n\n  Um conteúdo sobre:\n  - Overtrading.\n  - Revenge Trading.\n  - Incapacidade de aceitar o stop.\n  - Quebra de limites operacionais.\n  - Autossabotagem.\n  - Disciplina e controle de risco.\n\n  **Objetivo:** conectar o Trading Plan Club a uma das dores mais profundas do trader e construir uma ponte editorial para o módulo comportamental do MyTrading.Life.\n</box>\n\nMinha sugestão é que o quarto post tenha uma abordagem mais provocativa e psicológica. Precisamos mostrar que profissionalizar o trading não significa apenas aprender a ganhar dinheiro, mas aprender a proteger o capital, respeitar limites e interromper comportamentos destrutivos."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "3a824b95-2e8a-46e0-ad94-c5fa436011f5"
+        }
+      },
+      "parent": "3a824b95-2e8a-46e0-ad94-c5fa436011f5"
+    },
+    "5e55a303-e2aa-48b0-8a45-f92c54d30a86": {
+      "id": "5e55a303-e2aa-48b0-8a45-f92c54d30a86",
+      "message": {
+        "id": "5e55a303-e2aa-48b0-8a45-f92c54d30a86",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796861369.781,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Próximo"
+          ]
+        }
+      },
+      "parent": "1032bb54-b168-43d0-b8a5-efdf1e582d99"
+    },
+    "f725e2c9-ce25-4746-ba33-8ebdaf4039f0": {
+      "id": "f725e2c9-ce25-4746-ba33-8ebdaf4039f0",
+      "message": {
+        "id": "f725e2c9-ce25-4746-ba33-8ebdaf4039f0",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861381.175125,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 6s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "c381625a-488b-4bc6-afa2-f6045e5583fc"
+        }
+      },
+      "parent": "5e55a303-e2aa-48b0-8a45-f92c54d30a86"
+    },
+    "b2ca7e25-70cd-4f0d-bea3-880a2222e29c": {
+      "id": "b2ca7e25-70cd-4f0d-bea3-880a2222e29c",
+      "message": {
+        "id": "b2ca7e25-70cd-4f0d-bea3-880a2222e29c",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796861374.554096,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 04 — Você não perde dinheiro por não saber operar. Às vezes, perde por não saber parar.\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Psicologia e gestão</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Topo / Meio de funil</badge>\n</row>\n\n<AsyncImageGroup query={[\"trading psychology discipline dark minimalist editorial photography trader desk\",\"trading risk management stop loss red chart dark trading screen\",\"minimalist black cream bold typography financial discipline poster\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n**Objetivo estratégico:** provocar identificação com traders que conhecem técnicas e estratégias, mas comprometem seus resultados por não respeitarem limites operacionais.\n\n**Produto relacionado:** MyTrading.Life — módulo comportamental e acompanhamento de performance.\n\n**Tese central:** saber operar é uma habilidade. Saber interromper uma operação, uma sequência de perdas ou um dia ruim também faz parte da competência profissional.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"brutalist typography editorial black background cream text poster financial trading psychology\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      VOCÊ NÃO PERDE DINHEIRO POR NÃO SABER OPERAR.\n\n      ÀS VEZES, PERDE POR NÃO SABER PARAR.\n\n      <text color=\"secondary\" size=\"xs\">Frase de impacto. Pouco texto. Contraste visual forte.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trader frustrated looking at red trading screen dark cinematic photography\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — O CICLO**\n\n      Você começa o dia com um plano.\n\n      Toma um stop.\n\n      Fica frustrado.\n\n      Aumenta a frequência das operações.\n\n      Tenta recuperar o prejuízo.\n\n      E termina o dia fazendo exatamente aquilo que prometeu não fazer.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"red downward stock chart trading monitor closeup dark background\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — REVENGE TRADING**\n\n      O mercado não sabe que você perdeu dinheiro.\n\n      Não está tentando devolver seu prejuízo.\n\n      E não tem obrigação de oferecer uma segunda oportunidade.\n\n      Operar para recuperar uma perda é transformar uma decisão técnica em uma reação emocional.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading workstation multiple open charts cluttered computer screens dark photography\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — OVERTRADING**\n\n      Mais operações não significam mais oportunidades.\n\n      Muitas vezes, significam:\n\n      - Menos seletividade.\n      - Mais exposição ao risco.\n      - Decisões impulsivas.\n      - Desrespeito ao planejamento.\n\n      A capacidade de ficar de fora também é uma competência.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist stop loss risk management red warning trading interface black background\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — A INCAPACIDADE DE ACEITAR O STOP**\n\n      O stop faz parte da estratégia.\n\n      Mas, quando você começa a movê-lo, removê-lo ou aumentar o risco para evitar aceitar uma perda, deixa de executar seu plano.\n\n      Você não está mais protegendo sua operação.\n\n      Está tentando proteger seu ego.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal black cream editorial checklist risk control trading journal typography\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — REGRAS DE PROTEÇÃO**\n\n      Um trader precisa estabelecer limites antes de começar:\n\n      - Perda máxima diária.\n      - Número máximo de tentativas.\n      - Risco máximo por operação.\n      - Condições para interromper o pregão.\n      - Critérios para retomar as atividades.\n\n      Limites não são sugestões. São regras de proteção.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"closed laptop trading desk notebook pen minimalist moody photograph discipline\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — A DECISÃO MAIS IMPORTANTE**\n\n      Às vezes, sua melhor operação será aquela que você não fará.\n\n      Encerrar o pregão no limite planejado não é fracasso.\n\n      É cumprir o processo.\n\n      Preservar capital também é trabalhar.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"dark professional trading analytics behavioral performance dashboard risk metrics interface\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — ACOMPANHE SEU COMPORTAMENTO**\n\n      Você registra apenas quanto ganhou ou perdeu?\n\n      Também deveria acompanhar:\n\n      - Violações do plano.\n      - Operações impulsivas.\n      - Excesso de tentativas.\n      - Respeito aos limites.\n      - Evolução comportamental.\n\n      Performance não é apenas resultado financeiro.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist black cream bold typography poster trading discipline brand identity\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 09 — CTA**\n\n      O MERCADO NÃO PRECISA QUE VOCÊ OPERE TODOS OS DIAS.\n\n      PRECISA QUE VOCÊ ESTEJA PREPARADO PARA OPERAR QUANDO EXISTIR UMA OPORTUNIDADE.\n\n      Siga o Trading Plan Club.\n\n      Conhecimento. Método. Disciplina.\n    </box>\n  </row>\n</box>\n\n## 2. Legenda para Instagram\n\n<WritingBlock id=\"83144\" variant=\"social_post\">**O seu maior problema pode não estar na sua estratégia. Pode estar na sua incapacidade de respeitar os próprios limites.**\n\nVocê conhece aquela situação?\n\nComeça o pregão com um planejamento. Toma um stop e decide tentar novamente. Perde outra vez e aumenta a exposição. Depois, começa a procurar operações que nem sequer fazem parte da sua estratégia.\n\nQuando percebe, não está mais operando o mercado. Está tentando recuperar o dinheiro que perdeu.\n\nIsso tem nome: Revenge Trading.\n\nE existe outro comportamento igualmente perigoso: o Overtrading, quando você opera excessivamente, muitas vezes sem critérios suficientes.\n\nO problema é que nenhuma estratégia consegue compensar indefinidamente a ausência de controle de risco.\n\nUm trader profissional precisa saber:\n\n- Quando entrar.\n- Quando sair.\n- Quanto está disposto a perder.\n- Quantas tentativas pode realizar.\n- Quando encerrar definitivamente o pregão.\n\n**O stop não é o inimigo. A quebra do seu próprio planejamento é que pode destruir sua consistência.**\n\nAprender a parar também faz parte de aprender a operar.\n\nSiga @tradingplanclub.\n\n#TradingPlanClub #PsicologiaDoTrading #RevengeTrading #Overtrading #DisciplinaNoTrading #GestaoDeRisco #DayTrade #TraderProfissional #TradingPsychology</WritingBlock>\n\n## 3. Direção de arte\n\nEste post precisa ser visualmente diferente dos anteriores. A intenção é transmitir tensão, conflito e disciplina.\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"cinematic dark moody trading desk red screen emotional trading psychology\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 01–05**\n\n    <text color=\"secondary\" size=\"xs\">Tensão, fundos escuros, vermelho Bear e tipografia impactante.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"minimalist black white cream editorial typography discipline poster graphic design\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 06–09**\n\n    <text color=\"secondary\" size=\"xs\">Clareza, organização, regras, listas e mensagens fortes.</text>\n  </grid-item>\n</grid>\n\nUma decisão importante: não transforme esse post em uma propaganda do MyTrading.Life. O conteúdo precisa atingir emocionalmente o trader primeiro. O produto pode aparecer em uma publicação posterior, demonstrando como registrar e acompanhar esses comportamentos.\n\n## 4. Próximo conteúdo\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <badge color=\"info\">POST 05 · Educação técnica</badge>\n  <AsyncImage query=\"candlestick chart support resistance market structure technical analysis black dark background\" aspectRatio=\"16:9\" width=\"100%\"/>\n  **SUPORTE E RESISTÊNCIA: POR QUE O PREÇO REAGE NESSAS REGIÕES?**\n\n  Conteúdo educativo abordando:\n  - O conceito de suporte e resistência.\n  - Zonas versus linhas exatas.\n  - Liquidez acima das máximas e abaixo das mínimas.\n  - Rompimentos falsos.\n  - Retestes e mudança de polaridade.\n  - Como combinar estrutura e Price Action.\n\n  **Objetivo:** fortalecer a autoridade técnica do Trading Plan Club e gerar salvamentos e compartilhamentos.\n</box>\n\n**Uma orientação editorial para os próximos posts:** vamos alternar psicologia, fundamentos, análise técnica, inteligência quantitativa e demonstrações dos aplicativos. Assim, o Trading Plan Club não será percebido como apenas mais um perfil de frases sobre trading, mas como uma central de conhecimento e ferramentas para o desenvolvimento profissional do trader."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "f725e2c9-ce25-4746-ba33-8ebdaf4039f0"
+        }
+      },
+      "parent": "f725e2c9-ce25-4746-ba33-8ebdaf4039f0"
+    },
+    "d8cc8936-60b1-42df-a254-69e251c44dcb": {
+      "id": "d8cc8936-60b1-42df-a254-69e251c44dcb",
+      "message": {
+        "id": "d8cc8936-60b1-42df-a254-69e251c44dcb",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796862151.811,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok"
+          ]
+        }
+      },
+      "parent": "b2ca7e25-70cd-4f0d-bea3-880a2222e29c"
+    },
+    "3e6b3d75-a2c2-4391-b717-4efb40e1c154": {
+      "id": "3e6b3d75-a2c2-4391-b717-4efb40e1c154",
+      "message": {
+        "id": "3e6b3d75-a2c2-4391-b717-4efb40e1c154",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862163.924971,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Vamos manter a sequência editorial. O próximo será o **POST 05 — Suporte e Resistência: por que o preço reage nessas regiões?**, com abordagem técnica, exemplos gráficos e aplicação prática de Price Action."
+          ]
+        },
+        "metadata": {
+          "content_references": [],
+          "view_state": {},
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "c50ce98d-3ab5-49ef-b370-9c4f7c2ce449"
+        }
+      },
+      "parent": "d8cc8936-60b1-42df-a254-69e251c44dcb"
+    },
+    "bb9f274c-e0be-408d-b931-1579aec80cb6": {
+      "id": "bb9f274c-e0be-408d-b931-1579aec80cb6",
+      "message": {
+        "id": "bb9f274c-e0be-408d-b931-1579aec80cb6",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796862168.783,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok"
+          ]
+        }
+      },
+      "parent": "3e6b3d75-a2c2-4391-b717-4efb40e1c154"
+    },
+    "74e2133b-017d-4c1c-9b91-b38b5da9343e": {
+      "id": "74e2133b-017d-4c1c-9b91-b38b5da9343e",
+      "message": {
+        "id": "74e2133b-017d-4c1c-9b91-b38b5da9343e",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862173.82253,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Seguimos com o POST 05 na próxima etapa: **Suporte e Resistência — da teoria à leitura prática do mercado.**"
+          ]
+        },
+        "metadata": {
+          "content_references": [],
+          "view_state": {},
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "280030db-6211-40ca-affc-6fcf1fcc70ee"
+        }
+      },
+      "parent": "bb9f274c-e0be-408d-b931-1579aec80cb6"
+    },
+    "9e577405-65a1-4c86-9b5c-a3160d528029": {
+      "id": "9e577405-65a1-4c86-9b5c-a3160d528029",
+      "message": {
+        "id": "9e577405-65a1-4c86-9b5c-a3160d528029",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796862184.513,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "prossiga"
+          ]
+        }
+      },
+      "parent": "74e2133b-017d-4c1c-9b91-b38b5da9343e"
+    },
+    "6c598fd0-f793-47ac-98c7-d094ebc0db75": {
+      "id": "6c598fd0-f793-47ac-98c7-d094ebc0db75",
+      "message": {
+        "id": "6c598fd0-f793-47ac-98c7-d094ebc0db75",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862196.295943,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 7s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "f265246d-0a88-4688-b638-65114caa9df8"
+        }
+      },
+      "parent": "9e577405-65a1-4c86-9b5c-a3160d528029"
+    },
+    "6df8d6e3-be92-4dae-b674-7988a1aaf2b2": {
+      "id": "6df8d6e3-be92-4dae-b674-7988a1aaf2b2",
+      "message": {
+        "id": "6df8d6e3-be92-4dae-b674-7988a1aaf2b2",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862189.060987,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 05 — Suporte e Resistência: por que o preço reage nessas regiões?\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Educação técnica</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Topo de funil</badge>\n</row>\n\n<AsyncImageGroup query={[\"technical analysis candlestick chart support resistance zones tradingview dark chart\",\"price action support resistance breakout retest candlestick chart\",\"false breakout liquidity sweep trading chart candlesticks\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n**Objetivo estratégico:** ensinar o trader a identificar regiões relevantes no gráfico, compreender a dinâmica de oferta e demanda e evitar interpretações simplistas de suporte e resistência.\n\n**Público:** traders iniciantes e intermediários, com aplicação também para operadores experientes.\n\n**Tese central:** suporte e resistência não são linhas mágicas. São regiões nas quais o comportamento dos participantes pode produzir mudanças relevantes na dinâmica dos preços.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist brutalist editorial financial trading typography cream black poster\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      SUPORTE E RESISTÊNCIA.\n\n      POR QUE O PREÇO REAGE NESSAS REGIÕES?\n\n      <text color=\"secondary\" size=\"xs\">Subtítulo: Entenda a lógica por trás das regiões de decisão do mercado.</text>\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"candlestick chart horizontal support resistance lines technical analysis dark background\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — O CONCEITO**\n\n      **SUPORTE:** região onde a pressão compradora pode superar a vendedora, dificultando a continuidade da queda.\n\n      **RESISTÊNCIA:** região onde a pressão vendedora pode superar a compradora, dificultando a continuidade da alta.\n\n      Não são barreiras físicas. São regiões de disputa entre compradores e vendedores.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"financial candlestick chart support resistance zones rectangles highlighted technical analysis\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — ZONAS, NÃO LINHAS**\n\n      Um erro comum é marcar suporte e resistência como preços exatos.\n\n      Na prática, essas referências devem ser tratadas como zonas.\n\n      O mercado pode ultrapassar uma linha, testar novamente a região e reagir sem necessariamente invalidar a estrutura.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"market structure swing highs swing lows support resistance price action candlestick chart\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — COMO IDENTIFICAR**\n\n      Procure regiões que apresentem:\n\n      - Reações anteriores relevantes.\n      - Máximas e mínimas estruturais.\n      - Consolidações e rompimentos.\n      - Confluência com níveis de outros tempos gráficos.\n      - Evidências de rejeição ou aceitação de preço.\n\n      Quanto mais contexto, melhor a leitura.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"false breakout liquidity sweep above previous high candlestick chart technical analysis\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — ROMPIMENTO FALSO**\n\n      O preço ultrapassa uma resistência, atrai compradores e depois retorna para dentro da região.\n\n      Ou rompe um suporte, atrai vendedores e recupera o nível.\n\n      Esse comportamento pode representar uma varredura de liquidez.\n\n      Mas atenção: nem todo falso rompimento é uma manipulação institucional.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"support resistance breakout retest role reversal candlestick chart technical analysis\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — MUDANÇA DE POLARIDADE**\n\n      Uma resistência rompida pode passar a funcionar como suporte.\n\n      Um suporte perdido pode passar a funcionar como resistência.\n\n      Esse fenômeno é conhecido como mudança de polaridade.\n\n      A confirmação depende do comportamento do preço após o rompimento.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"price action candlestick rejection wick volume VWAP technical analysis trading chart\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — COMO OPERAR ESSAS REGIÕES?**\n\n      Não compre simplesmente porque o preço chegou ao suporte.\n\n      Não venda simplesmente porque chegou à resistência.\n\n      Observe:\n\n      - Contexto de mercado.\n      - Reação do preço.\n      - Estrutura e deslocamento.\n      - Volume e liquidez.\n      - Ponto de invalidação.\n      - Relação risco-retorno.\n\n      **A região é o contexto. A confirmação é o gatilho.**\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"professional technical analysis chart multiple timeframe trading dashboard dark screen\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — UMA LEITURA MAIS COMPLETA**\n\n      Combine diferentes tempos gráficos:\n\n      **4H:** contexto e regiões principais.\n\n      **15M:** estrutura e zonas operacionais.\n\n      **5M / 1M:** comportamento do preço e possíveis gatilhos.\n\n      Evite procurar entradas sem compreender o contexto maior.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist editorial black cream financial education typography poster\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 09 — CTA**\n\n      NÃO MARQUE LINHAS NO GRÁFICO SEM ENTENDER O QUE ELAS REPRESENTAM.\n\n      Aprenda a interpretar o comportamento do preço.\n\n      Siga o Trading Plan Club.\n\n      Conhecimento. Método. Inteligência.\n    </box>\n  </row>\n</box>\n\n## 2. Legenda para Instagram\n\n<WritingBlock id=\"83145\" variant=\"social_post\">**Por que o preço encontra compradores em determinadas regiões e vendedores em outras?**\n\nSuporte e resistência estão entre os conceitos mais conhecidos da análise técnica. Mas também estão entre os mais mal interpretados.\n\nMuitos traders simplesmente desenham linhas horizontais e esperam que o preço reaja.\n\nO problema é que o mercado não respeita linhas por obrigação.\n\nEssas regiões representam áreas de disputa, nas quais diferentes participantes podem tomar decisões de compra, venda, realização de lucros e proteção de posições.\n\nPara interpretar essas regiões, você precisa observar:\n\n📍 Máximas e mínimas relevantes.\n\n📍 Regiões de consolidação.\n\n📍 Rompimentos e retestes.\n\n📍 Varreduras de liquidez.\n\n📍 Mudanças na estrutura de mercado.\n\n📍 Reações do preço e volume.\n\n**Uma região importante não é um sinal automático de entrada. É um contexto que precisa ser interpretado.**\n\nAprenda a ler o mercado antes de tentar antecipar seus movimentos.\n\nSiga @tradingplanclub para aprofundar seus conhecimentos sobre Price Action e análise técnica.\n\n#TradingPlanClub #PriceAction #SuporteEResistencia #AnaliseTecnica #MarketStructure #SmartMoneyConcepts #DayTrade #Trading #EducacaoParaTraders</WritingBlock>\n\n## 3. Direção de arte\n\nNeste post, os gráficos devem ser os protagonistas. Recomendo utilizar exemplos reais ou diagramas didáticos próprios, em vez de imagens genéricas.\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"technical trading chart support resistance horizontal zones candlestick dark chart\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 02 e 03**\n\n    <text color=\"secondary\" size=\"xs\">Zonas horizontais, candles e marcações técnicas.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"false breakout liquidity sweep candlestick technical analysis annotated chart\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slide 05**\n\n    <text color=\"secondary\" size=\"xs\">Rompimento, rejeição e retorno à região.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"breakout retest support resistance polarity reversal trading chart\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slide 06**\n\n    <text color=\"secondary\" size=\"xs\">Demonstração de mudança de polaridade.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"multi timeframe technical analysis trading chart 4 hour 15 minute 5 minute\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slide 08**\n\n    <text color=\"secondary\" size=\"xs\">Hierarquia de tempos gráficos.</text>\n  </grid-item>\n</grid>\n\n**Especificação:** 1080 × 1350 px, paleta Paper/Ink, destaques Bull e Bear, linhas técnicas em Tape e tipografia do Design System.\n\n## 4. Sugestão de conteúdo complementar\n\nEste assunto merece uma publicação derivada em formato de Reels:\n\n**Tema:** 3 erros que traders cometem ao operar suporte e resistência.\n\n1. Comprar imediatamente ao tocar o suporte.\n2. Vender imediatamente ao tocar a resistência.\n3. Confundir rompimento com confirmação de rompimento.\n\nDuração sugerida: 35–45 segundos.\n\n## 5. Próximo conteúdo — POST 06\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <badge color=\"info\">POST 06 · Gestão de risco</badge>\n  <AsyncImage query=\"risk reward trading chart stop loss take profit risk reward ratio educational trading graphic dark background\" aspectRatio=\"16:9\" width=\"100%\"/>\n  **RISK/REWARD: POR QUE VOCÊ NÃO PRECISA ACERTAR TODAS AS OPERAÇÕES PARA SER LUCRATIVO?**\n\n  Vamos abordar:\n  - Relação risco-retorno.\n  - Taxa de acerto.\n  - Expectativa matemática.\n  - Payoff.\n  - Exemplos de operações 1:1, 1:2 e 1:3.\n  - A importância da consistência estatística.\n\n  **Objetivo:** educação técnica, salvamentos e compartilhamentos.\n</box>\n\nUma observação editorial: já temos cinco publicações com temas distintos, mas precisamos começar a construir séries recorrentes. Sugiro criar uma identidade chamada **Trading Essentials**, reunindo conceitos fundamentais como suporte e resistência, estrutura de mercado, Price Action, VWAP e gestão de risco. Isso transforma posts isolados em uma biblioteca de conhecimento reconhecível do Trading Plan Club."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "6c598fd0-f793-47ac-98c7-d094ebc0db75"
+        }
+      },
+      "parent": "6c598fd0-f793-47ac-98c7-d094ebc0db75"
+    },
+    "93ad6bba-93f1-4e3a-b8ce-afe2820bfa28": {
+      "id": "93ad6bba-93f1-4e3a-b8ce-afe2820bfa28",
+      "message": {
+        "id": "93ad6bba-93f1-4e3a-b8ce-afe2820bfa28",
+        "author": {
+          "role": "user",
+          "name": null
+        },
+        "create_time": 1796862787.512,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Prossiga"
+          ]
+        }
+      },
+      "parent": "6df8d6e3-be92-4dae-b674-7988a1aaf2b2"
+    },
+    "ed725e7a-7aa8-45f2-a65b-5b5007acbbd9": {
+      "id": "ed725e7a-7aa8-45f2-a65b-5b5007acbbd9",
+      "message": {
+        "id": "ed725e7a-7aa8-45f2-a65b-5b5007acbbd9",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862799.549086,
+        "content": {
+          "content_type": "reasoning_recap",
+          "content": "Pensou por 7s"
+        },
+        "metadata": {
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "66995e6c-b987-4338-94f2-f947811f1a6a"
+        }
+      },
+      "parent": "93ad6bba-93f1-4e3a-b8ce-afe2820bfa28"
+    },
+    "0645a128-dc36-4ddc-a2f6-d3f489737631": {
+      "id": "0645a128-dc36-4ddc-a2f6-d3f489737631",
+      "message": {
+        "id": "0645a128-dc36-4ddc-a2f6-d3f489737631",
+        "author": {
+          "role": "assistant",
+          "name": null
+        },
+        "create_time": 1796862792.395659,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# POST 06 — Risk/Reward: por que você não precisa acertar todas as operações para ser lucrativo?\n\n<row align=\"center\" gap={2}>\n  <badge color=\"info\">Trading Essentials</badge>\n  <badge color=\"secondary\">Carrossel Instagram</badge>\n  <badge color=\"success\">Educação técnica</badge>\n</row>\n\n<AsyncImageGroup query={[\"risk reward ratio trading chart stop loss take profit 1 to 2 illustration\",\"trading expectancy win rate profit loss financial analytics chart\",\"professional trading risk management dashboard dark interface\"]} aspectRatio=\"5:4\" layout=\"bento\"/>\n\n**Objetivo estratégico:** ensinar que lucratividade depende da combinação entre taxa de acerto, ganho médio e perda média — e não apenas de acertar muitas operações.\n\n**Tese central:** você não precisa ganhar sempre. Precisa que seus ganhos e perdas estejam estruturados de maneira matematicamente favorável.\n\n## 1. Roteiro do carrossel\n\n<box gap={3}>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimal brutalist black cream typography poster trading risk reward\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 01 — CAPA**\n\n      VOCÊ NÃO PRECISA ACERTAR TODAS AS OPERAÇÕES PARA GANHAR DINHEIRO.\n\n      PRECISA ENTENDER O RISCO E O RETORNO.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading candlestick chart stop loss take profit entry point annotated\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 02 — O CONCEITO**\n\n      Risk/Reward é a relação entre o que você está disposto a perder e o que pretende ganhar em uma operação.\n\n      Exemplo:\n\n      - Risco: R$ 100.\n      - Retorno potencial: R$ 200.\n\n      Relação: **1:2**.\n\n      Você arrisca uma unidade para buscar duas.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"risk reward ratio 1 1 1 2 1 3 trading infographic black cream\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 03 — TRÊS RELAÇÕES DIFERENTES**\n\n      **1:1** — arrisca R$ 100 para buscar R$ 100.\n\n      **1:2** — arrisca R$ 100 para buscar R$ 200.\n\n      **1:3** — arrisca R$ 100 para buscar R$ 300.\n\n      Quanto maior o retorno potencial em relação ao risco, menor pode ser a taxa de acerto necessária para atingir o ponto de equilíbrio.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"financial trading win rate statistics percentage analytics infographic\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 04 — A TAXA DE ACERTO NÃO CONTA TUDO**\n\n      Imagine dois traders:\n\n      **TRADER A**\n      - Acerta 70%.\n      - Ganha R$ 50 por operação vencedora.\n      - Perde R$ 150 por operação perdedora.\n\n      **TRADER B**\n      - Acerta 40%.\n      - Ganha R$ 200 por operação vencedora.\n      - Perde R$ 100 por operação perdedora.\n\n      Quem tem a melhor expectativa matemática?\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"mathematical trading expectancy financial statistics chart positive negative expected value\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 05 — A MATEMÁTICA RESPONDE**\n\n      Trader A:\n\n      70% × 50 − 30% × 150 = **−R$ 10**\n\n      Trader B:\n\n      40% × 200 − 60% × 100 = **+R$ 20**\n\n      Mesmo acertando menos, o Trader B apresenta expectativa positiva por operação.\n\n      O importante não é apenas quantas vezes você ganha, mas quanto ganha quando acerta e quanto perde quando erra.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading profit factor expectancy equity curve analytics dashboard\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 06 — EXPECTATIVA MATEMÁTICA**\n\n      A expectativa representa o resultado médio esperado por operação, considerando as probabilidades e os valores médios de ganhos e perdas.\n\n      \\[\n      E=(P_g \\times G_m)-(P_p \\times P_m)\n      \\]\n\n      Uma estratégia precisa apresentar expectativa positiva depois de considerados custos, taxas e slippage.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"trading risk management stop loss position sizing trading desk chart\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 07 — O RISCO VEM PRIMEIRO**\n\n      Uma relação 1:3 não transforma automaticamente uma estratégia em boa.\n\n      O alvo precisa ser plausível dentro da estrutura do mercado.\n\n      O stop precisa representar uma invalidação real.\n\n      E o tamanho da posição precisa respeitar seu limite de risco.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"professional trading performance statistics analytics dashboard equity curve dark interface\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 08 — MEÇA SUA ESTRATÉGIA**\n\n      Conheça seus números:\n\n      - Taxa de acerto.\n      - Ganho médio.\n      - Perda média.\n      - Payoff.\n      - Expectativa matemática.\n      - Drawdown.\n\n      Sem histórico suficiente, você não sabe se sua estratégia possui vantagem estatística.\n    </box>\n  </row>\n  <divider color=\"subtle\"/>\n  <row align=start gap={3}>\n    <AsyncImage query=\"minimalist cream black trading education editorial typography poster\" aspectRatio=\"3:4\" maxWidth=\"112px\"/>\n    <box flex=\"1\" gap={1}>\n      **SLIDE 09 — CTA**\n\n      PARE DE CONTAR APENAS QUANTAS VEZES VOCÊ ACERTA.\n\n      COMECE A ENTENDER A MATEMÁTICA POR TRÁS DOS SEUS RESULTADOS.\n\n      Siga o Trading Plan Club.\n\n      Trading Essentials.\n    </box>\n  </row>\n</box>\n\n## 2. Quadro educativo: taxa de acerto versus Risk/Reward\n\nEste é o principal elemento didático da publicação.\n\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Simulação de 100 operações**\n\n  <box gap={1}>\n    **Trader A — Alta taxa de acerto**\n    <row justify=\"between\">\n      <text color=\"secondary\" size=\"sm\">70 ganhos / 30 perdas</text>\n      <title color=\"danger\" size=\"xl\" tabularNums>−R$ 1.000</title>\n    </row>\n    <box background=\"surface-tertiary\" height=\"10px\" radius=\"full\" clip>\n      <box background=\"#1FA938\" width=\"70%\" height=\"10px\" radius=\"full\"/>\n    </box>\n  </box>\n  <divider color=\"subtle\"/>\n  <box gap={1}>\n    **Trader B — Melhor relação ganho/perda**\n    <row justify=\"between\">\n      <text color=\"secondary\" size=\"sm\">40 ganhos / 60 perdas</text>\n      <title color=\"success\" size=\"xl\" tabularNums>+R$ 2.000</title>\n    </row>\n    <box background=\"surface-tertiary\" height=\"10px\" radius=\"full\" clip>\n      <box background=\"#1FA938\" width=\"40%\" height=\"10px\" radius=\"full\"/>\n    </box>\n  </box>\n  <text color=\"secondary\" size=\"xs\">Valores brutos, sem custos operacionais. Trader A: +R$ 50 por ganho e −R$ 150 por perda. Trader B: +R$ 200 por ganho e −R$ 100 por perda.</text>\n</box>\n\n## 3. Legenda para Instagram\n\n<WritingBlock id=\"83146\" variant=\"social_post\">**Você ainda acredita que precisa acertar a maioria das operações para ganhar dinheiro no trading?**\n\nEsse é um dos equívocos mais comuns entre traders.\n\nA taxa de acerto é importante, mas não conta a história completa.\n\nImagine dois operadores:\n\nO primeiro acerta 70% das operações, mas ganha pouco quando acerta e perde muito quando erra.\n\nO segundo acerta apenas 40%, mas seus ganhos médios são significativamente maiores que suas perdas.\n\nQual deles apresenta melhor expectativa matemática?\n\nA resposta está na relação entre probabilidade, ganho médio e perda média.\n\nÉ por isso que todo trader precisa compreender:\n\n📊 Taxa de acerto (Win Rate).\n\n📊 Relação risco-retorno (Risk/Reward).\n\n📊 Payoff.\n\n📊 Expectativa matemática.\n\n📊 Drawdown.\n\nUma estratégia não se torna lucrativa porque apresenta muitos acertos. Ela precisa demonstrar vantagem estatística ao longo de uma amostra adequada de operações.\n\n**Não persiga uma taxa de acerto bonita. Construa uma vantagem matemática sustentável.**\n\nSiga @tradingplanclub.\n\n#TradingPlanClub #RiskReward #GestaoDeRisco #ExpectativaMatematica #Trading #DayTrade #TraderProfissional #PriceAction #TradingEssentials</WritingBlock>\n\n## 4. Direção de arte\n\n<grid columns={2} gap={2}>\n  <grid-item>\n    <AsyncImage query=\"minimalist risk reward trading infographic black cream green red typography\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 01–03**\n\n    <text color=\"secondary\" size=\"xs\">Diagramas de risco, alvos e proporções.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"financial analytics trading statistics win rate performance data visualization dark terminal\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slides 04–06**\n\n    <text color=\"secondary\" size=\"xs\">Estatísticas, cálculos e comparações.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"trading candlestick chart stop loss take profit annotated technical analysis\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slide 07**\n\n    <text color=\"secondary\" size=\"xs\">Aplicação prática no gráfico.</text>\n  </grid-item>\n  <grid-item>\n    <AsyncImage query=\"premium dark trading analytics software dashboard equity curve\" aspectRatio=\"4:5\" width=\"100%\"/>\n    **Slide 08**\n\n    <text color=\"secondary\" size=\"xs\">Conexão visual com MyTrading.Life.</text>\n  </grid-item>\n</grid>\n\n## 5. Conteúdo complementar: calculadora de Risk/Reward\n\nUma boa oportunidade para transformar esse assunto em conteúdo interativo nos Stories.\n\n{@body const [risk,setRisk] = DIL.useState(\"100\")}\n{@body const [reward,setReward] = DIL.useState(\"200\")}\n{@body const r = Math.max(0,Number(risk)||0)}\n{@body const g = Math.max(0,Number(reward)||0)}\n{@body const ratio = r>0?g/r:0}\n{@body const breakeven = r+g>0?r/(r+g)*100:0}\n<box border radius=\"lg\" padding={3} gap={3}>\n  **Calculadora de Risk/Reward**\n  <box gap={1}>\n    <label>Risco por operação (R$)</label>\n    <input value={risk} onChange={setRisk} inputType=\"number\" placeholder=\"100\"/>\n  </box>\n  <box gap={1}>\n    <label>Retorno potencial (R$)</label>\n    <input value={reward} onChange={setReward} inputType=\"number\" placeholder=\"200\"/>\n  </box>\n  <divider color=\"subtle\"/>\n  <grid columns={2} gap={2}>\n    <grid-item>\n      <box background=\"surface-secondary\" padding={3} radius=\"md\">\n        <text color=\"secondary\" size=\"xs\">Risk/Reward</text>\n        <title size=\"2xl\" tabularNums>{r>0?`1:${ratio.toFixed(2)}`:\"—\"}</title>\n      </box>\n    </grid-item>\n    <grid-item>\n      <box background=\"surface-secondary\" padding={3} radius=\"md\">\n        <text color=\"secondary\" size=\"xs\">Win Rate de equilíbrio</text>\n        <title size=\"2xl\" tabularNums>{r>0?`${breakeven.toFixed(1)}%`:\"—\"}</title>\n      </box>\n    </grid-item>\n  </grid>\n  <text color=\"secondary\" size=\"xs\">Taxa de acerto mínima teórica para expectativa zero, considerando ganhos e perdas constantes e sem custos.</text>\n</box>\n\n## 6. Próxima publicação — POST 07\n\n<box border radius=\"lg\" padding={3} gap={2}>\n  <badge color=\"info\">Trading Essentials</badge>\n  <AsyncImage query=\"VWAP trading indicator candlestick chart intraday financial market dark interface\" aspectRatio=\"16:9\" width=\"100%\"/>\n  **VWAP: POR QUE TANTOS TRADERS ACOMPANHAM ESSE INDICADOR?**\n\n  Conteúdo sobre:\n  - O que é VWAP.\n  - Como funciona seu cálculo.\n  - Preço acima e abaixo da VWAP.\n  - VWAP como referência intradiária.\n  - VWAP Bands.\n  - Combinação com Price Action e estrutura de mercado.\n\n  **Objetivo:** aprofundar a educação técnica e aproximar o conteúdo das ferramentas utilizadas pelos traders de futuros americanos e brasileiros.\n</box>\n\n**Diretriz editorial:** a série Trading Essentials começa a ganhar identidade própria. Vamos construir uma biblioteca de conceitos que tenha valor educativo independente dos produtos comerciais. A conversão deve ser consequência da autoridade construída, não o assunto dominante de todas as publicações."
+          ]
+        },
+        "metadata": {
+          "view_state": {},
+          "content_references": [
+            {
+              "type": "client_defined_widget",
+              "alt": null,
+              "prompt_text": null
+            },
+            {
+              "type": "hidden"
+            }
+          ],
+          "resolved_model_slug": "gpt-6",
+          "model_slug": "gpt-6",
+          "parent_id": "ed725e7a-7aa8-45f2-a65b-5b5007acbbd9"
+        }
+      },
+      "parent": "ed725e7a-7aa8-45f2-a65b-5b5007acbbd9"
+    }
+  }
+}
