@@ -1,304 +1,201 @@
-# TradingPlan Marketing
+# TradingPlan Marketing — Definição do Projeto
 
-## Definição do Projeto
+**Versão:** 1.1.0  
+**Status:** Diretriz operacional  
+**Data:** 29/12/2026  
+**Documento de referência:** este arquivo define o propósito, as prioridades e as regras práticas do repositório.
 
-**Documento:** Definição do Projeto\
-**Versão:** 1.0.0\
-**Status:** Documento-base --- direção estratégica definida\
-**Data:** 28/12/2026
-
-------------------------------------------------------------------------
+---
 
 ## 1. Propósito
 
-O TradingPlan Marketing é uma infraestrutura de conhecimento, conteúdo e
-inteligência de marketing para o ecossistema Trading Plan Club.
+O TradingPlan Marketing é a base de recuperação, organização e reutilização do conhecimento e dos materiais de marketing produzidos pelo ecossistema Trading Plan Club.
 
-Seu propósito é preservar o patrimônio intelectual já produzido,
-organizar esse conhecimento de forma rastreável e transformá-lo em
-recursos operacionais reutilizáveis por pessoas, processos, ferramentas
-e agentes de inteligência artificial.
+Seu propósito principal é localizar o que já foi criado, extrair conteúdos e ativos úteis, organizá-los de forma acessível e encaminhá-los para revisão humana e eventual reutilização.
 
-O projeto não se limita à organização de arquivos. Seu resultado
-esperado é uma base operacional capaz de apoiar a comunicação dos
-produtos, a produção editorial, a aquisição de usuários e a melhoria
-contínua das ações de marketing.
+O repositório deve transformar o histórico de conversas, documentos e projetos em um acervo prático de peças e recursos de marketing. Não deve se transformar em um projeto de auditoria, documentação ou governança por si só.
 
-## 2. Objetivos
+## 2. Objetivo prioritário
 
-1.  Preservar fontes originais, conversas, documentos, imagens e versões
-    históricas.
-2.  Inventariar e verificar a integridade dos arquivos.
-3.  Registrar a origem, a versão e o histórico de cada conteúdo
-    relevante.
-4.  Estruturar o conhecimento institucional sobre marca, produtos,
-    público e posicionamento.
-5.  Estabelecer padrões editoriais, taxonomias e processos de aprovação.
-6.  Desenvolver agentes de IA fundamentados em conhecimento validado.
-7.  Organizar a operação de marketing por canais, campanhas, funis e
-    métricas.
-8.  Reduzir retrabalho, perda de contexto e dependência de buscas
-    manuais em conversas antigas.
+**Identificar e extrair conteúdo.**
+
+O trabalho deve priorizar a recuperação de materiais concretos, incluindo:
+
+- Posts e carrosséis.
+- Stories e sequências de stories.
+- Roteiros e ideias para Reels e vídeos.
+- Legendas, chamadas, títulos e textos promocionais.
+- Campanhas, conceitos e ângulos criativos.
+- Direções de arte, referências visuais e prompts.
+- Imagens, ilustrações, arquivos editáveis e demais assets.
+- Materiais educativos e conteúdos que possam ser adaptados para divulgação dos produtos.
+
+O resultado esperado de cada recuperação é um conjunto de materiais legíveis, organizados e prontos para avaliação e uso posterior.
 
 ## 3. Escopo
 
 O projeto abrange:
 
--   Recuperação e preservação do acervo histórico.
--   Auditoria técnica e documental.
--   Catálogo de conhecimento e metadados.
--   Base institucional da marca e dos produtos.
--   Governança editorial e identidade verbal.
--   Estratégia e produção de conteúdo.
--   Planejamento de campanhas e canais.
--   Especificação e validação de agentes de IA.
--   Documentação de workflows e ferramentas.
--   Organização de métricas e aprendizado de marketing.
+1. Localizar conteúdos e ativos nas fontes disponíveis.
+2. Extrair e organizar os materiais relevantes.
+3. Preservar a referência à fonte de origem.
+4. Identificar, associar e recuperar assets quando estiverem disponíveis.
+5. Indicar de forma objetiva o que não pôde ser recuperado.
+6. Encaminhar os materiais para revisão humana.
+7. Preparar conteúdos aprovados para adaptação, produção ou publicação.
+8. Recriar no Canva peças cujos elementos visuais não estejam disponíveis ou precisem de atualização.
+9. Apoiar o planejamento e a produção de marketing dos produtos e iniciativas do Trading Plan Club.
 
-Não fazem parte do escopo inicial a publicação automática de conteúdo, a
-execução irrestrita de campanhas ou a adoção de qualquer conteúdo
-histórico como informação oficial sem revisão.
+A extração não equivale à aprovação editorial, à confirmação de publicação ou à validação de resultados. Essas decisões pertencem à revisão humana e à operação responsável.
 
-## 4. Princípios de governança
+## 4. Princípios operacionais
 
-### 4.1 Preservação antes da reorganização
+### 4.1 Extração antes de auditoria
 
-Fontes e extrações históricas devem ser preservadas. Nenhum arquivo deve
-ser apagado, sobrescrito, renomeado ou movido durante a auditoria sem
-decisão explícita e registro.
+A prioridade é avançar na identificação e extração dos materiais. Auditorias e verificações técnicas são auxiliares: só devem ser realizadas quando uma dúvida ou falha concreta impedir a recuperação, a localização, a compreensão ou a utilização do conteúdo.
 
-### 4.2 Proveniência
+Não realizar auditorias de auditorias. Não repetir verificações já suficientes apenas para produzir novas confirmações ou relatórios.
 
-Todo conteúdo incorporado à base ativa deve manter, sempre que possível,
-referência à sua origem, arquivo, conversa, versão e data de
-recuperação.
+### 4.2 Entrega prática
 
-### 4.3 Separação entre histórico e conhecimento ativo
+O trabalho deve resultar em peças, textos, criativos, assets ou inventários úteis para a próxima etapa. Relatórios e documentação só devem ser produzidos quando ajudarem diretamente a localizar, compreender ou utilizar os materiais.
 
-O arquivo histórico é evidência do que foi produzido. A base ativa
-contém apenas materiais selecionados, classificados e aprovados para uso
-operacional.
+### 4.3 Revisão humana
 
-### 4.4 Aprovação explícita
+Todo conteúdo recuperado deve ser considerado material de trabalho até passar pela revisão humana. Não é necessário criar processos complexos de aprovação para realizar a extração.
 
-Nenhum conteúdo será considerado oficial apenas por ter sido produzido
-pelo ChatGPT ou por outra ferramenta de IA.
+### 4.4 Preservação da origem
 
-Devem ser distinguidos: - Conteúdo proposto. - Conteúdo produzido. -
-Conteúdo revisado. - Conteúdo aprovado. - Conteúdo publicado. - Conteúdo
-com resultados mensurados.
+Sempre que viável, manter uma referência simples à conversa, arquivo, projeto ou fonte de onde o material foi extraído. A rastreabilidade deve permitir retornar à origem sem criar burocracia ou metadados desnecessários.
 
-### 4.5 Rastreabilidade das alterações
+### 4.5 Preservar sem bloquear
 
-Mudanças relevantes em documentos ativos devem preservar histórico,
-versão e justificativa quando aplicável.
+Não alterar nem substituir fontes históricas durante a extração. Entretanto, uma pendência técnica ou visual não deve bloquear a recuperação dos elementos que já estão disponíveis.
 
-### 4.6 Não inferir fatos ausentes
+### 4.6 Não inventar recuperação
 
-Quando uma fonte não comprovar uma informação --- por exemplo,
-publicação de uma campanha, desempenho ou aprovação --- essa informação
-deve permanecer como desconhecida ou não comprovada.
+Distinguir claramente:
+- Conteúdo textual efetivamente recuperado.
+- Asset original efetivamente disponível.
+- Referência visual, descrição ou prompt preservado.
+- Elemento que precisará ser localizado, adaptado ou recriado.
 
-## 5. Arquitetura do repositório
+Uma descrição ou referência de imagem não deve ser apresentada como se fosse o arquivo original.
 
-A estrutura abaixo é a arquitetura de referência. A criação e o
-preenchimento das pastas ocorrerão por etapas, após validação do acervo.
+### 4.7 Simplicidade e agilidade
 
-``` text
-TradingPlan_Marketing/
-│
-├── source/                     # Fontes originais preservadas
-│
-├── current/                    # Conhecimento operacional aprovado
-│   ├── brand/
-│   ├── products/
-│   ├── audience/
-│   ├── positioning/
-│   ├── value-proposition/
-│   ├── editorial/
-│   ├── social-media/
-│   ├── youtube/
-│   ├── campaigns/
-│   └── assets/
-│
-├── archive/                    # Histórico preservado
-│   ├── extractions/
-│   ├── releases/
-│   └── legacy/
-│
-├── governance/                 # Regras, padrões e esquemas
-│   ├── standards/
-│   ├── taxonomy/
-│   ├── schemas/
-│   └── procedures/
-│
-├── agents/                     # Especificações dos agentes
-│   ├── content-strategist/
-│   ├── content-writer/
-│   ├── content-editor/
-│   └── marketing-analyst/
-│
-├── workflows/                  # Processos operacionais
-│
-├── tools/                      # Scripts e utilitários
-│
-├── reports/                    # Auditorias e relatórios
-│
-├── docs/                       # Documentação do projeto
-│
-├── tpc-marketing.code-workspace
-└── README.md
-```
+Evitar burocracia, estruturas excessivas, processos paralelos e documentação redundante. Antes de criar uma pasta, subpasta, arquivo de controle ou procedimento, verificar se existe uma necessidade operacional concreta. Se não houver benefício claro para a extração ou utilização dos materiais, não criar.
 
-### Responsabilidade dos diretórios
+## 5. Fluxo de trabalho
 
-  Diretório       Responsabilidade
-  --------------- -----------------------------------------------
-  `source/`       Fontes originais, preservadas e sem edição
-  `current/`      Conteúdo validado e aprovado para uso
-  `archive/`      Extrações, releases e materiais históricos
-  `governance/`   Padrões, taxonomias, esquemas e procedimentos
-  `agents/`       Definições, instruções e testes dos agentes
-  `workflows/`    Fluxos de trabalho e processos recorrentes
-  `tools/`        Scripts de auditoria, conversão e manutenção
-  `reports/`      Relatórios de auditoria e acompanhamento
-  `docs/`         Documentação e decisões do projeto
+O fluxo padrão é simples e pode ser adaptado à fonte:
 
-A pasta `source/` não deve ser preenchida com cópias indiscriminadas das
-extrações. Cada fonte incorporada deve ter origem identificável.
+1. **Identificar:** localizar conversas, documentos, projetos e materiais que contenham conteúdo de marketing.
+2. **Extrair:** recuperar as peças e seus componentes — texto, formato, sequência, legenda, direção de arte e referências.
+3. **Associar assets:** vincular imagens e arquivos disponíveis às peças correspondentes; registrar objetivamente os elementos ausentes.
+4. **Organizar:** agrupar por produto, campanha, canal ou formato, conforme facilitar a consulta e a reutilização.
+5. **Encaminhar para revisão:** disponibilizar o material recuperado para avaliação humana, sem presumir aprovação.
+6. **Preparar para uso:** adaptar ou recriar no Canva quando necessário e, após aprovação, incorporar à operação de marketing.
 
-## 6. Ciclo de vida dos documentos
+Não é necessário concluir uma auditoria geral da fonte antes de começar a extrair conteúdos úteis.
 
-Os documentos serão classificados por estado editorial:
+## 6. Organização do repositório
 
-  Estado           Significado
-  ---------------- ----------------------------------
-  `discovered`     Documento localizado no acervo
-  `extracted`      Conteúdo recuperado de uma fonte
-  `under_review`   Em revisão humana ou técnica
-  `approved`       Validado para uso operacional
-  `deprecated`     Substituído ou descontinuado
-  `rejected`       Não aprovado para uso
+A estrutura existente deve ser utilizada de forma pragmática. As pastas de nível principal têm as seguintes finalidades:
 
-Esses estados devem ser registrados nos metadados dos documentos. Não
-devem ser inferidos apenas pela localização em uma pasta.
+| Local | Finalidade |
+|---|---|
+| `source/` | Fontes originais disponibilizadas ao projeto, quando necessário mantê-las separadas. |
+| `archive/` | Histórico preservado, pacotes de extração, versões antigas e materiais de referência. |
+| `current/` | Materiais selecionados e aprovados para uso atual na operação de marketing. |
+| `governance/` | Regras e padrões que sejam realmente necessários para orientar o trabalho. |
+| `agents/` | Instruções e definições de agentes utilizados pelo projeto. |
+| `workflows/` | Fluxos recorrentes que tragam ganho operacional concreto. |
+| `tools/` | Scripts e utilitários usados na recuperação, conversão ou produção. |
+| `reports/` | Relatórios pontuais que apoiem decisões ou resolvam questões concretas. |
+| `docs/` | Documentação essencial do projeto. |
 
-## 7. Metadados mínimos
+A estrutura não é uma obrigação de preenchimento. Pastas podem permanecer vazias ou não ser utilizadas. Não criar subpastas para antecipar necessidades hipotéticas.
 
-Cada documento incorporado ao catálogo deverá registrar, conforme a
-disponibilidade:
+### Histórico e materiais ativos
 
--   Identificador único.
--   Título.
--   Produto ou área relacionada.
--   Categoria e tags.
--   Caminho do arquivo.
--   Fonte ou referência de origem.
--   Data de criação, quando conhecida.
--   Data de extração ou registro.
--   Versão.
--   Estado editorial.
--   Responsável pela revisão ou aprovação, quando aplicável.
--   Relações com outros documentos.
--   Hash de integridade, quando aplicável.
+- O material original e os pacotes históricos devem permanecer preservados.
+- As extrações devem manter vínculo com sua fonte.
+- Materiais extraídos ainda não revisados não devem ser apresentados como aprovados.
+- Somente materiais selecionados e aprovados devem ser tratados como referência operacional em `current/`.
+- A adaptação ou recriação de uma peça deve preservar, quando relevante, a referência ao material que lhe deu origem.
 
-A ausência de um dado deve ser representada como desconhecida, e não
-preenchida por suposição.
+## 7. Identificação e rastreabilidade dos materiais
 
-## 8. Fases de execução
+A organização deve priorizar informações simples que ajudem a encontrar e compreender cada peça:
 
-  -----------------------------------------------------------------------
-  Fase                    Entrega principal       Critério de conclusão
-  ----------------------- ----------------------- -----------------------
-  01 --- Recuperação e    Inventário e            Arquivos inventariados,
-  auditoria               verificação de          legíveis e falhas
-                          integridade             identificadas
+- Título ou identificação da peça.
+- Produto, projeto ou campanha relacionada, quando identificável.
+- Tipo de conteúdo ou formato.
+- Fonte de origem ou caminho para o material original.
+- Situação da recuperação ou revisão, quando relevante.
+- Referências aos assets associados, quando disponíveis.
 
-  02 --- Manifesto e      Relação entre fontes,   Origem e histórico
-  proveniência            versões e documentos    rastreáveis
+Essas informações podem constar no próprio documento, no nome do arquivo ou em um inventário simples. Não exigir um manifesto, hash, identificador ou esquema de metadados para cada peça quando isso não trouxer benefício prático.
 
-  03 --- Catálogo de      Conteúdos classificados Taxonomia e metadados
-  conhecimento            e pesquisáveis          aplicados
+Não preencher lacunas por suposição. Usar indicações objetivas como “não localizado”, “não disponível na fonte” ou “recriação necessária”.
 
-  04 --- Base             Marca, produtos,        Informações revisadas e
-  institucional           público e               aprovadas
-                          posicionamento          
+## 8. Situação dos conteúdos
 
-  05 --- Sistema          Padrões, processos e    Governança documentada
-  editorial               critérios de aprovação  
+Para evitar confusão entre recuperação e aprovação, utilizar estados simples quando necessário:
 
-  06 --- Agentes de IA    Agentes especificados e Testes de qualidade e
-                          testados                aderência às fontes
+- **Localizado:** material identificado na fonte.
+- **Extraído:** conteúdo recuperado e organizado.
+- **Em revisão:** aguardando avaliação humana.
+- **Aprovado:** liberado para uso operacional.
+- **Arquivado:** mantido como histórico ou substituído.
 
-  07 --- Operação de      Calendário, campanhas e Fluxos operacionais e
-  marketing               métricas                indicadores definidos
-  -----------------------------------------------------------------------
+Esses estados são orientações de trabalho, não uma exigência de criar campos ou registros adicionais para todo arquivo.
 
-As fases podem ter atividades sobrepostas, mas suas entregas e critérios
-de conclusão devem ser preservados.
+## 9. Revisão, Canva e reutilização
 
-## 9. Entregáveis finais
+A revisão humana deve avaliar, conforme o tipo de material:
 
-1.  **Acervo histórico preservado:** fontes e extrações organizadas sem
-    perda de proveniência.
-2.  **Manifesto de integridade:** inventário, hashes, falhas e relações
-    entre versões.
-3.  **Catálogo de conhecimento:** documentos classificados por produto,
-    finalidade, origem e estado.
-4.  **Base institucional:** informações aprovadas sobre marca, produtos,
-    público e posicionamento.
-5.  **Sistema editorial:** padrões, taxonomia, revisão e aprovação.
-6.  **Sistema de agentes:** especificações, fontes autorizadas, limites
-    e testes.
-7.  **Sistema operacional de marketing:** workflows, calendário,
-    campanhas e métricas.
+- Adequação à marca e ao produto.
+- Clareza e qualidade da mensagem.
+- Atualidade das informações.
+- Adequação ao público e ao canal.
+- Necessidade de ajustes no texto ou no conceito visual.
+- Disponibilidade e qualidade dos assets.
 
-## 10. Critérios de sucesso
+Quando a imagem original não estiver disponível, a peça textual ainda deve ser extraída. A direção de arte, o prompt ou a descrição visual podem servir de referência para localizar um asset equivalente ou recriar a peça no Canva.
 
-O projeto será considerado operacional quando:
+A recriação deve ser identificada como uma nova versão ou adaptação, e não como recuperação do arquivo original.
 
--   For possível localizar um conteúdo por tema, produto, finalidade ou
-    identificador.
--   A origem e o estado editorial de cada conteúdo ativo forem
-    verificáveis.
--   O acervo histórico estiver preservado e sua integridade documentada.
--   Agentes de IA utilizarem fontes autorizadas e distinguirem fatos de
-    hipóteses.
--   Conteúdos puderem ser atualizados sem perder histórico ou contexto.
--   A produção de marketing seguir processos repetíveis, com revisão e
-    aprovação.
--   A operação permitir relacionar conteúdo, canal, campanha e resultado
-    mensurado.
+## 10. Auditorias e verificações técnicas
 
-## 11. Estado atual e próximo marco
+Auditorias não são o objetivo do projeto nem uma etapa obrigatória anterior à extração.
 
-O projeto está na **Fase 01 --- Recuperação e auditoria**.
+Realizar uma verificação técnica somente quando houver uma questão concreta, por exemplo:
+- Arquivo que não abre ou parece incompleto.
+- Divergência que impeça identificar a versão correta.
+- Ausência de conteúdo esperado que afete a extração.
+- Dúvida real sobre a origem de um material.
+- Problema que comprometa a possibilidade de reutilização.
 
-A enumeração mais recente identificou 941 arquivos em
-`archive/extractions/`. Um teste específico encontrou 156 caminhos
-absolutos com 260 caracteres ou mais e calculou SHA-256 para os 156
-arquivos sem registrar erros no teste do Git Bash.
+A verificação deve ter escopo limitado à questão identificada. Resolvida a dúvida, retomar a extração. Não criar novas rodadas de auditoria, relatórios ou documentos de controle sem uma necessidade específica.
 
-Esse resultado demonstra que esses arquivos puderam ser lidos por aquele
-procedimento. Ainda não representa a conclusão da auditoria integral do
-acervo.
+## 11. Critérios de sucesso
 
-O próximo marco é concluir o inventário SHA-256 de todos os arquivos
-abrangidos, analisar falhas e registrar o manifesto de integridade.
-Nenhum conteúdo deve ser movido para `current/` apenas com base na
-existência ou no hash do arquivo.
+O projeto avança quando:
+
+- Conteúdos e assets existentes são identificados e recuperados.
+- As peças ficam organizadas por produto, campanha, canal ou formato.
+- É possível localizar a fonte de origem dos materiais relevantes.
+- Pendências de texto ou imagem ficam claras sem impedir o uso do que foi recuperado.
+- Os materiais chegam à revisão humana em formato acessível.
+- Peças aprovadas podem ser adaptadas, recriadas no Canva e incorporadas à operação.
+- O acervo reduz retrabalho e evita que conteúdos já produzidos precisem ser criados novamente sem necessidade.
+
+O sucesso não é medido pela quantidade de auditorias, hashes, manifestos, relatórios ou documentos de governança produzidos.
 
 ## 12. Regra central
 
-**A auditoria é um meio, não o produto final.**
+**Menos auditoria e burocracia; mais identificação, extração e disponibilização de conteúdo.**
 
-O resultado pretendido é uma infraestrutura de conhecimento e
-inteligência de marketing que permita ao Trading Plan Club preservar o
-que já produziu, aprender com seu histórico e operar a produção e a
-aquisição de forma sistemática, rastreável e assistida por IA.
-
-------------------------------------------------------------------------
-
-**Documento de referência:** decisões estruturais e estratégicas
-posteriores devem ser registradas e refletidas neste documento quando
-alterarem o escopo, a arquitetura ou os princípios do projeto.
+O TradingPlan Marketing existe para transformar o conhecimento e os materiais já produzidos em recursos concretos para a comunicação, divulgação e evolução dos produtos do Trading Plan Club. A documentação, a governança e as ferramentas devem servir a esse objetivo — nunca competir com ele.
