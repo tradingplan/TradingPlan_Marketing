@@ -1,115 +1,64 @@
 # TradingPlan Marketing
 
-Infraestrutura de conhecimento, conteúdo e inteligência de marketing do
-Trading Plan Club.
+Base de recuperação, organização e reutilização dos conteúdos e ativos de marketing do **Trading Plan Club**.
 
-## Propósito
+## Objetivo
 
-Organizar e preservar o conhecimento produzido pelo projeto, estabelecer
-uma base institucional confiável e sustentar a produção editorial, o
-marketing, a aquisição de usuários e a evolução dos produtos do Trading
-Plan Club.
+**Identificar e extrair o que já foi produzido.**
 
-Este repositório não é apenas um arquivo de conteúdos. É uma estrutura
-governada para transformar fontes e conhecimento validado em ativos
-reutilizáveis, processos e agentes de IA.
+Este repositório reúne e organiza materiais existentes para que possam ser revisados por pessoas, adaptados e reutilizados na operação de marketing.
 
-## Estado do projeto
+O foco está em recuperar:
 
-**Fase atual:** 01 --- Recuperação e auditoria do acervo.
+- Posts, carrosséis e stories.
+- Roteiros de Reels e vídeos.
+- Legendas, chamadas e textos promocionais.
+- Campanhas, conceitos criativos e direções de arte.
+- Prompts, imagens, arquivos editáveis e outros assets.
+- Conteúdos relacionados aos produtos e iniciativas do Trading Plan Club.
 
-O trabalho está concentrado em inventariar os materiais históricos,
-verificar sua integridade e estabelecer rastreabilidade antes de
-promover qualquer conteúdo para a base operacional.
+## Como trabalhamos
 
-## Documentos principais
+1. Identificar as fontes e os conteúdos relevantes.
+2. Extrair as peças e seus componentes.
+3. Associar os assets disponíveis e apontar o que estiver faltando.
+4. Organizar os materiais por produto, campanha, canal ou formato.
+5. Encaminhar tudo para revisão humana.
+6. Adaptar ou recriar no Canva quando necessário.
+7. Incorporar à operação somente o que tiver sido aprovado.
 
--   [Definição do Projeto](docs/PROJECT_DEFINITION.md) --- propósito,
-    escopo, arquitetura, governança, fases e critérios de sucesso.
--   [Relatórios de auditoria](reports/) --- inventários, resultados de
-    integridade e registros de validação.
--   [Ferramentas](tools/) --- scripts e utilitários do projeto.
--   [Governança](governance/) --- padrões, taxonomias, esquemas e
-    procedimentos.
+A extração não significa aprovação editorial ou confirmação de publicação.
 
-> A Definição do Projeto é o documento de referência. Este README
-> funciona como porta de entrada e orientação operacional; não duplica
-> as regras completas.
+## Princípios essenciais
 
-## Arquitetura do repositório
+- **Extração antes de auditoria:** não é necessário auditar uma fonte inteira para começar a recuperar o conteúdo disponível.
+- **Sem auditorias de auditorias:** não repetir verificações ou produzir relatórios que não resolvam uma questão concreta.
+- **Preservar a origem:** manter referências simples que permitam retornar à fonte.
+- **Não bloquear entregas:** pendências de imagens ou arquivos não devem impedir a extração dos textos e demais elementos disponíveis.
+- **Distinguir original de recriação:** referência visual, prompt e descrição não são o mesmo que o arquivo original.
+- **Revisão humana:** todo material extraído segue para avaliação antes de ser considerado aprovado.
+- **Simplicidade:** não criar pastas, subpastas, documentos ou processos sem necessidade operacional clara.
 
-``` text
-TradingPlan_Marketing/
-├── source/       # Fontes originais preservadas
-├── current/      # Conhecimento operacional aprovado
-├── archive/      # Histórico de extrações, releases e legado
-├── governance/   # Padrões, taxonomias, esquemas e procedimentos
-├── agents/       # Especificações dos agentes de IA
-├── workflows/    # Processos operacionais
-├── tools/        # Scripts e utilitários
-├── reports/      # Auditorias e relatórios
-├── docs/         # Definições e documentação do projeto
-└── README.md
-```
+## Estrutura do repositório
 
-A estrutura é uma arquitetura de referência. Diretórios e conteúdos
-devem ser incorporados conforme a necessidade e a validação do acervo;
-não se deve criar conteúdo fictício apenas para preencher pastas.
+| Diretório | Uso |
+|---|---|
+| `source/` | Fontes originais, quando mantidas separadamente. |
+| `archive/` | Histórico, extrações e materiais de referência. |
+| `current/` | Conteúdos aprovados para uso atual. |
+| `governance/` | Regras e padrões necessários. |
+| `agents/` | Definições dos agentes do projeto. |
+| `workflows/` | Fluxos recorrentes úteis à operação. |
+| `tools/` | Scripts e utilitários. |
+| `reports/` | Relatórios pontuais necessários. |
+| `docs/` | Documentação essencial. |
 
-## Regras essenciais
+A estrutura é flexível. Não é necessário preencher todos os diretórios nem criar subpastas antecipadamente.
 
-1.  **Preservar antes de reorganizar.** Não alterar nem excluir fontes
-    históricas durante a recuperação.
-2.  **Separar origem, histórico e operação.** `source/` guarda fontes
-    originais; `archive/` mantém o histórico; `current/` contém somente
-    conhecimento aprovado para uso operacional.
-3.  **Não presumir aprovação.** Conteúdo produzido não é automaticamente
-    conteúdo validado, oficial ou publicado.
-4.  **Manter proveniência.** Todo item incorporado à base deve ter
-    origem identificável e metadados suficientes para rastreio.
-5.  **Registrar incertezas.** Quando uma informação não estiver
-    comprovada, classificá-la como desconhecida ou pendente; não
-    preencher lacunas por suposição.
-6.  **Evitar ações destrutivas.** Não deduplicar, sobrescrever ou mover
-    arquivos históricos sem procedimento explícito, evidência e
-    possibilidade de recuperação.
+## Documento de referência
 
-## Ciclo de vida do conhecimento
+Consulte [docs/PROJECT_DEFINITION.md](docs/PROJECT_DEFINITION.md) para conhecer o propósito, o fluxo de trabalho e as diretrizes completas do projeto.
 
-Os estados documentais adotados são:
+## Regra central
 
-`discovered` → `extracted` → `under_review` → `approved`
-
-Também podem ser utilizados `deprecated` e `rejected`, conforme os
-critérios definidos na documentação de governança.
-
-Somente materiais em estado `approved` devem ser tratados como
-conhecimento operacional em `current/`.
-
-## Auditoria
-
-Os scripts e procedimentos de auditoria devem ser executados a partir da
-raiz do repositório e conforme as instruções do próprio script. Antes de
-executar uma nova versão, confira seus parâmetros, arquivos de saída e
-comportamento diante de erros.
-
-**Atenção:** a auditoria integral V4 ainda precisa ser executada e seus
-relatórios revisados. Os testes anteriores de leitura e hash dos
-caminhos longos não substituem a auditoria completa dos arquivos.
-
-## Próximos marcos
-
-1.  Concluir a auditoria de integridade do acervo.
-2.  Comparar versões e identificar arquivos idênticos, divergentes e
-    exclusivos, sem excluir duplicatas automaticamente.
-3.  Consolidar manifesto de integridade e proveniência.
-4.  Construir o catálogo de conhecimento.
-5.  Validar a base institucional de marca, produtos, público e
-    posicionamento.
-6.  Implantar governança editorial, agentes e workflows.
-7.  Operar marketing com planejamento, execução e mensuração.
-
-## Princípio central
-
-**Nenhum conteúdo deve se tornar referência operacional sem origem
-rastreável, classificação explícita e validação adequada.**
+**Menos auditoria e burocracia; mais conteúdo recuperado, organizado e pronto para revisão e reutilização.**
