@@ -1,7 +1,10 @@
 # Relatório de revisão — POST 04: Você precisa saber parar
 
+> **Atualização de classificação:** o destino editorial correto é `current/institutional/`, não MyTrading.Life. A versão de trabalho revisada está em `current/institutional/POST-04-voce-precisa-saber-parar-V2.md`, acompanhada de `RELATORIO-REVISAO-POST-04-V2.md`.
+
 **Origem:** `archive/extractions/instagram-trading-plan-club-2/POST-04-voce-precisa-saber-parar.md`  
-**Peça relacionada:** `POST-04-voce-precisa-saber-parar.md`  
+**Status deste registro:** relatório anterior preservado para rastreabilidade; substituído para fins de produção pelo relatório V2 no destino institucional.
+
 **Destino:** MyTrading.Life  
 **Status:** Pendente de revisão humana. Não publicar.
 
