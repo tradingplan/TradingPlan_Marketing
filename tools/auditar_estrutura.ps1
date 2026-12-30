@@ -7,7 +7,7 @@
 
 $ErrorActionPreference = "Continue"
 
-$Root = $PSScriptRoot
+$Root = Split-Path -Parent $PSScriptRoot
 $Reports = Join-Path $Root "reports"
 $Timestamp = Get-Date -Format "yyyyMMdd_HHmmss"
 

@@ -8,7 +8,7 @@
 $ErrorActionPreference = "Stop"
 
 # Caminho da pasta archive
-$Archive = Join-Path $PSScriptRoot "archive"
+$Archive = Join-Path (Split-Path -Parent $PSScriptRoot) "archive"
 
 if (-not (Test-Path $Archive)) {
     New-Item -ItemType Directory -Path $Archive -Force | Out-Null
